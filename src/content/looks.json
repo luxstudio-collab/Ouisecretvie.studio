@@ -2486,5 +2486,232 @@
     "note": "Fiyat talep üzerine (AP butikleri)"
    }
   ]
+ },
+ {
+  "slug": "sofia-richie-buz-mavisi-gstaad",
+  "date": "2026-12-08",
+  "title": "Gstaad'da Buz Mavisi: Saten Bluz, Buz Grisi Blazer ve İnci",
+  "subtitle": "Sofia Richie Grainge",
+  "gender": "kadin",
+  "formula": "Buz mavisi saten vatkalı bluzu buz grisi blazerin altına al, saten kuşaklı geniş jeanle tonu yumuşat, beyaz saten Alexa slingback'e bas, inci yumurta çantayı bileğine as; gümüş-inci damla küpe, ince inci kolye ve çelik AP Royal Oak ile Sofia Richie Grainge'in logosuz sessiz lüksünü kur, son dokunuş çiçeksi bir parfüm. Gstaad'da karlı bir öğle yemeği.",
+  "image": "/looks/sofia-richie-buz-mavisi-gstaad.jpg",
+  "tags": [
+   "quiet-luxury"
+  ],
+  "place": {
+   "label": "Gstaad · İsviçre",
+   "url": "https://www.google.com/maps/search/?api=1&query=Gstaad%20Switzerland",
+   "credit": "GstaadTourismus, Wikimedia Commons, CC BY-SA 3.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3AGstaadPanoramaVillage.jpg"
+  },
+  "items": [
+   {
+    "category": "Saten bluz (kahraman)",
+    "brand": "Ipekyol",
+    "name": "Buz mavisi saten görünümlü vatkalı bluz",
+    "price": 1499.5,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260006136028_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/mavi-saten-gorunumlu-vatkali-bluz"
+   },
+   {
+    "category": "Blazer",
+    "brand": "Ipekyol",
+    "name": "Buz grisi bel vurgulu blazer",
+    "price": 4199.7,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/SS26/Koleksiyon/IS1260106035055_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/gri-bel-vurgulu-blazer-",
+    "note": "Bazı bedenler tükendi (8.12)"
+   },
+   {
+    "category": "Geniş jean",
+    "brand": "Ipekyol",
+    "name": "Mavi kontrast saten kuşaklı geniş jean",
+    "price": 3499.5,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260003197629_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/mavi-kontrast-saten-kusakli-pantolon"
+   },
+   {
+    "category": "Saten slingback",
+    "brand": "Manolo Blahnik (SSENSE)",
+    "name": "White Alexa saten slingback",
+    "price": 1125,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/262140F122024_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/manolo-blahnik/white-alexa-satin-slingback-heels/19278671",
+    "currency": "USD"
+   },
+   {
+    "category": "İnci çanta (ikon)",
+    "brand": "Simone Rocha (SSENSE)",
+    "name": "Off-White Pearl Egg Pouch",
+    "price": 695,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/271405F048000_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/simone-rocha/off-white-pearl-egg-pouch/85155335",
+    "currency": "USD"
+   },
+   {
+    "category": "İnci damla küpe",
+    "brand": "Sophie Buhai (SSENSE)",
+    "name": "Audrey küpe, gümüş, inci ve kuvars",
+    "price": 750,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/271942F022001_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/sophie-buhai/audrey-earrings/295169444",
+    "currency": "USD"
+   },
+   {
+    "category": "İnci kolye",
+    "brand": "Sophie Buhai (SSENSE)",
+    "name": "15\" Pearl Mermaid kolye, gümüş",
+    "price": 695,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/271942F023014_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/sophie-buhai/15-pearl-mermaid-necklace/84670102",
+    "currency": "USD"
+   },
+   {
+    "category": "Parfüm",
+    "brand": "Ipekyol",
+    "name": "Naturel Flora D'or EDP 100 ml",
+    "price": 2999,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/XXXX/I00000088021003.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/naturel-flora-d-or-eau-de-parfum-100-ml-"
+   },
+   {
+    "category": "Saat",
+    "brand": "Audemars Piguet",
+    "name": "Royal Oak Selfwinding 34 mm, paslanmaz çelik, beyaz kadran (77450ST)",
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/77450ST.OO.1361ST.02.html",
+    "note": "Fiyat talep üzerine (AP butikleri)"
+   }
+  ]
+ },
+ {
+  "slug": "panodan-gri-ceket-siyah-balikci-flore",
+  "date": "2026-12-08",
+  "title": "Panodan: Gri Kısa Ceket, Siyah Balıkçı, Flare Pantolon ve Le Teckel",
+  "subtitle": "Panodan",
+  "gender": "kadin",
+  "formula": "Kontrast yakalı gri kısa ceketi siyah yün balıkçının üstüne giy, siyah flare pantolonla bacağı uzat, sivri stiletto botla bitir, Alaïa Le Teckel'i omzuna al; çelik AP Royal Oak ile panodaki le STYLE ROOM pininin gri-siyah, gümüş şehir formülünü kur. Saint-Germain'de Café de Flore'da bir kahve.",
+  "image": "/looks/panodan-gri-ceket-siyah-balikci-flore.jpg",
+  "tags": [
+   "affordable-finds"
+  ],
+  "place": {
+   "label": "Café de Flore · Paris",
+   "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20de%20Flore%20Paris",
+   "credit": "Arnaud 25, Wikimedia Commons, Public domain",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3ACaf%C3%A9_de_Flore.jpg"
+  },
+  "items": [
+   {
+    "category": "Kısa ceket (kahraman)",
+    "brand": "Ipekyol",
+    "name": "Gri kontrast yakalı kısa ceket",
+    "price": 3499.3,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260005108005_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/gri-kontrast-yaka-ceket"
+   },
+   {
+    "category": "Yün balıkçı",
+    "brand": "Ipekyol",
+    "name": "Siyah yün içerikli balıkçı yaka triko",
+    "price": 2799.3,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260050046001_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/siyah-yun-icerikli-balikci-yaka-triko-"
+   },
+   {
+    "category": "Flare pantolon",
+    "brand": "Ipekyol",
+    "name": "Siyah flare fit pantolon",
+    "price": 1599.2,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260003122001_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/siyah-flare-fit-pantolon-43825"
+   },
+   {
+    "category": "Stiletto bot",
+    "brand": "Derimod",
+    "name": "Siyah fermuarlı ince topuklu sivri deri bot",
+    "price": 9599,
+    "image": "https://cdn.shopify.com/s/files/1/0742/8105/8617/files/4c85d826e78d6caed4a682b7d1117d3b_125b40f4-c07d-45db-a724-87ff4e9078e1.jpg?v=1791203132",
+    "url": "https://www.derimod.com.tr/products/kadin-siyah-fermuarli-ince-topuklu-deri-bot-af140005dv-5637145339"
+   },
+   {
+    "category": "Omuz çantası (ikon)",
+    "brand": "Alaïa (SSENSE)",
+    "name": "Black Le Teckel Small",
+    "price": 2800,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/271483F048002_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/alaia/black-le-teckel-small-bag/253367523",
+    "currency": "USD"
+   },
+   {
+    "category": "Saat",
+    "brand": "Audemars Piguet",
+    "name": "Royal Oak Selfwinding 34 mm, paslanmaz çelik, beyaz kadran (77450ST)",
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/77450ST.OO.1361ST.02.html",
+    "note": "Fiyat talep üzerine (AP butikleri)"
+   }
+  ]
+ },
+ {
+  "slug": "erkek-lacivert-bordo-burlington",
+  "date": "2026-12-08",
+  "title": "Erkek: Londra'da Aralık Alışverişi, Lacivert Örgü Ceket, Bordo Triko ve Gri",
+  "subtitle": "Paul Mescal",
+  "gender": "erkek",
+  "formula": "Lacivert merino örgü ceketi bordo yarım fermuarlı trikonun üstüne giy, gri pantolonla dengele, püsküllü siyah loaferla bitir; çelik AP Royal Oak ile Paul Mescal'ın rahat ama özenli şehir duruşunu kur. Londra'da Burlington Arcade'de bir aralık öğleden sonrası.",
+  "image": "/looks/erkek-lacivert-bordo-burlington.jpg",
+  "tags": [
+   "everyday-luxury"
+  ],
+  "place": {
+   "label": "Burlington Arcade · Londra",
+   "url": "https://www.google.com/maps/search/?api=1&query=Burlington%20Arcade%20London",
+   "credit": "Gryffindor, Wikimedia Commons, CC BY-SA 3.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3ABurlington_Arcade_2444.JPG"
+  },
+  "items": [
+   {
+    "category": "Örgü ceket (kahraman)",
+    "brand": "Bluemint",
+    "name": "Lincoln dark navy ekstra ince merino örgü ceket",
+    "price": 12800,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/BM62048989MW-155-1.jpg?v=1794838596",
+    "url": "https://www.bluemint.com/products/lincoln-dark-navy-ceket"
+   },
+   {
+    "category": "Yarım fermuarlı triko",
+    "brand": "Bluemint",
+    "name": "Nelson bordo yarım fermuarlı triko",
+    "price": 6200,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/BM62020347MW-407-1_add2b8e3-39a6-496d-83e7-3c78f0ad30c1.jpg?v=1794838536",
+    "url": "https://www.bluemint.com/products/nelson-burgundy-triko"
+   },
+   {
+    "category": "Pantolon",
+    "brand": "Bluemint",
+    "name": "Brayden space grey pantolon",
+    "price": 5900,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/BM620091026MW-1238-1.jpg?v=1794838496",
+    "url": "https://www.bluemint.com/products/brayden-space-grey-pantolon"
+   },
+   {
+    "category": "Püsküllü loafer",
+    "brand": "Derimod",
+    "name": "Siyah püsküllü deri loafer",
+    "price": 5999,
+    "image": "https://cdn.shopify.com/s/files/1/0742/8105/8617/files/1c7aa4fa9817ba095753434a8ff3db24.jpg?v=1785702036",
+    "url": "https://www.derimod.com.tr/products/erkek-siyah-puskullu-deri-casual-loafer-wm710025dv-5637145339",
+    "note": "7.499 → 5.999 TL (%20) · 8.12 itibarıyla sitede"
+   },
+   {
+    "category": "Saat",
+    "brand": "Audemars Piguet",
+    "name": "Royal Oak Selfwinding 41 mm, paslanmaz çelik, gri kadran (15510ST)",
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/15510ST.OO.1320ST.10.html",
+    "note": "Fiyat talep üzerine (AP butikleri)"
+   }
+  ]
  }
 ]

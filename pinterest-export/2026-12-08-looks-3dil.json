@@ -1,0 +1,457 @@
+[
+ {
+  "slug": "sofia-richie-buz-mavisi-gstaad",
+  "date": "2026-12-08",
+  "title": {
+   "tr": "Gstaad'da Buz Mavisi: Saten Bluz, Buz Grisi Blazer ve İnci",
+   "en": "Ice Blue in Gstaad: Satin Blouse, Ice-Grey Blazer and Pearls",
+   "fr": "Bleu glacier à Gstaad : blouse en satin, blazer gris glacier et perles"
+  },
+  "subtitle": {
+   "tr": "Sofia Richie Grainge",
+   "en": "Sofia Richie Grainge",
+   "fr": "Sofia Richie Grainge"
+  },
+  "gender": "kadin",
+  "formula": {
+   "tr": "Buz mavisi saten vatkalı bluzu buz grisi blazerin altına al, saten kuşaklı geniş jeanle tonu yumuşat, beyaz saten Alexa slingback'e bas, inci yumurta çantayı bileğine as; gümüş-inci damla küpe, ince inci kolye ve çelik AP Royal Oak ile Sofia Richie Grainge'in logosuz sessiz lüksünü kur, son dokunuş çiçeksi bir parfüm. Gstaad'da karlı bir öğle yemeği.",
+   "en": "Layer the ice-blue satin shoulder-pad blouse under an ice-grey blazer, soften the tone with satin-waist wide jeans, step into white satin Alexa slingbacks and hang the pearl egg pouch from your wrist; build Sofia Richie Grainge's logo-free quiet luxury with silver-and-pearl drop earrings, a fine pearl necklace and a steel AP Royal Oak, finished with a floral scent. A snowy lunch in Gstaad.",
+   "fr": "Glissez la blouse à épaulettes en satin bleu glacier sous un blazer gris glacier, adoucissez avec un jean large à ceinture satinée, chaussez les slingbacks Alexa en satin blanc et suspendez la pochette œuf perlée au poignet ; composez le luxe discret sans logo de Sofia Richie Grainge avec des pendants argent et perle, un fin collier de perles et une AP Royal Oak en acier, puis un parfum floral. Un déjeuner enneigé à Gstaad."
+  },
+  "image": "/looks/sofia-richie-buz-mavisi-gstaad.jpg",
+  "tags": [
+   "quiet-luxury"
+  ],
+  "place": {
+   "label": {
+    "tr": "Gstaad · İsviçre",
+    "en": "Gstaad · Switzerland",
+    "fr": "Gstaad · Suisse"
+   },
+   "url": "https://www.google.com/maps/search/?api=1&query=Gstaad%20Switzerland",
+   "credit": "GstaadTourismus, Wikimedia Commons, CC BY-SA 3.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3AGstaadPanoramaVillage.jpg"
+  },
+  "items": [
+   {
+    "category": {
+     "tr": "Saten bluz (kahraman)",
+     "en": "Satin blouse (hero)",
+     "fr": "Blouse en satin (pièce maîtresse)"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Buz mavisi saten görünümlü vatkalı bluz",
+     "en": "Ice-blue satin-look shoulder-pad blouse",
+     "fr": "Blouse à épaulettes effet satin bleu glacier"
+    },
+    "price": 1499.5,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260006136028_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/mavi-saten-gorunumlu-vatkali-bluz"
+   },
+   {
+    "category": {
+     "tr": "Blazer",
+     "en": "Blazer",
+     "fr": "Blazer"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Buz grisi bel vurgulu blazer",
+     "en": "Ice-grey waist-defined blazer",
+     "fr": "Blazer gris glacier cintré"
+    },
+    "price": 4199.7,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/SS26/Koleksiyon/IS1260106035055_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/gri-bel-vurgulu-blazer-",
+    "note": {
+     "tr": "Bazı bedenler tükendi (8.12)",
+     "en": "Some sizes sold out (8 Dec)",
+     "fr": "Certaines tailles épuisées (8 déc.)"
+    }
+   },
+   {
+    "category": {
+     "tr": "Geniş jean",
+     "en": "Wide jeans",
+     "fr": "Jean large"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Mavi kontrast saten kuşaklı geniş jean",
+     "en": "Blue wide jeans with contrast satin waistband",
+     "fr": "Jean large bleu à ceinture satin contrastée"
+    },
+    "price": 3499.5,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260003197629_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/mavi-kontrast-saten-kusakli-pantolon"
+   },
+   {
+    "category": {
+     "tr": "Saten slingback",
+     "en": "Satin slingbacks",
+     "fr": "Slingbacks en satin"
+    },
+    "brand": "Manolo Blahnik (SSENSE)",
+    "name": {
+     "tr": "White Alexa saten slingback",
+     "en": "White Alexa satin slingbacks",
+     "fr": "Slingbacks Alexa en satin blanc"
+    },
+    "price": 1125,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/262140F122024_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/manolo-blahnik/white-alexa-satin-slingback-heels/19278671",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "İnci çanta (ikon)",
+     "en": "Pearl bag (icon)",
+     "fr": "Sac perlé (icône)"
+    },
+    "brand": "Simone Rocha (SSENSE)",
+    "name": {
+     "tr": "Off-White Pearl Egg Pouch",
+     "en": "Off-White Pearl Egg Pouch",
+     "fr": "Pochette œuf perlée blanc cassé"
+    },
+    "price": 695,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/271405F048000_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/simone-rocha/off-white-pearl-egg-pouch/85155335",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "İnci damla küpe",
+     "en": "Pearl drop earrings",
+     "fr": "Pendants en perle"
+    },
+    "brand": "Sophie Buhai (SSENSE)",
+    "name": {
+     "tr": "Audrey küpe, gümüş, inci ve kuvars",
+     "en": "Audrey earrings, silver, pearl and quartz",
+     "fr": "Boucles Audrey, argent, perle et quartz"
+    },
+    "price": 750,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/271942F022001_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/sophie-buhai/audrey-earrings/295169444",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "İnci kolye",
+     "en": "Pearl necklace",
+     "fr": "Collier de perles"
+    },
+    "brand": "Sophie Buhai (SSENSE)",
+    "name": {
+     "tr": "15\" Pearl Mermaid kolye, gümüş",
+     "en": "15\" Pearl Mermaid necklace, silver",
+     "fr": "Collier Pearl Mermaid 15\", argent"
+    },
+    "price": 695,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/271942F023014_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/sophie-buhai/15-pearl-mermaid-necklace/84670102",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "Parfüm",
+     "en": "Perfume",
+     "fr": "Parfum"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Naturel Flora D'or EDP 100 ml",
+     "en": "Naturel Flora D'or EDP 100 ml",
+     "fr": "Naturel Flora D'or EDP 100 ml"
+    },
+    "price": 2999,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/XXXX/I00000088021003.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/naturel-flora-d-or-eau-de-parfum-100-ml-"
+   },
+   {
+    "category": {
+     "tr": "Saat",
+     "en": "Watch",
+     "fr": "Montre"
+    },
+    "brand": "Audemars Piguet",
+    "name": {
+     "tr": "Royal Oak Selfwinding 34 mm, paslanmaz çelik, beyaz kadran (77450ST)",
+     "en": "Royal Oak Selfwinding 34 mm, stainless steel, white dial (77450ST)",
+     "fr": "Royal Oak Selfwinding 34 mm, acier, cadran blanc (77450ST)"
+    },
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/77450ST.OO.1361ST.02.html",
+    "note": {
+     "tr": "Fiyat talep üzerine (AP butikleri)",
+     "en": "Price on request (AP boutiques)",
+     "fr": "Prix sur demande (boutiques AP)"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "panodan-gri-ceket-siyah-balikci-flore",
+  "date": "2026-12-08",
+  "title": {
+   "tr": "Panodan: Gri Kısa Ceket, Siyah Balıkçı, Flare Pantolon ve Le Teckel",
+   "en": "From the Board: Grey Cropped Jacket, Black Turtleneck, Flared Trousers and Le Teckel",
+   "fr": "Du tableau : veste courte grise, col roulé noir, pantalon évasé et Le Teckel"
+  },
+  "subtitle": {
+   "tr": "Panodan",
+   "en": "From the board",
+   "fr": "Du tableau"
+  },
+  "gender": "kadin",
+  "formula": {
+   "tr": "Kontrast yakalı gri kısa ceketi siyah yün balıkçının üstüne giy, siyah flare pantolonla bacağı uzat, sivri stiletto botla bitir, Alaïa Le Teckel'i omzuna al; çelik AP Royal Oak ile panodaki le STYLE ROOM pininin gri-siyah, gümüş şehir formülünü kur. Saint-Germain'de Café de Flore'da bir kahve.",
+   "en": "Wear the grey cropped jacket with its contrast collar over a black wool turtleneck, lengthen the leg with black flared trousers, finish with pointed stiletto boots and carry the Alaïa Le Teckel; recreate the grey-and-black, silver city formula of the le STYLE ROOM pin from the board with a steel AP Royal Oak. A coffee at Café de Flore in Saint-Germain.",
+   "fr": "Portez la veste courte grise à col contrasté sur un col roulé en laine noir, allongez la jambe avec un pantalon évasé noir, terminez par des bottines stiletto pointues et prenez le Le Teckel d'Alaïa ; recréez la formule citadine gris et noir, argentée, de l'épingle le STYLE ROOM du tableau avec une AP Royal Oak en acier. Un café au Café de Flore à Saint-Germain."
+  },
+  "image": "/looks/panodan-gri-ceket-siyah-balikci-flore.jpg",
+  "tags": [
+   "affordable-finds"
+  ],
+  "place": {
+   "label": {
+    "tr": "Café de Flore · Paris",
+    "en": "Café de Flore · Paris",
+    "fr": "Café de Flore · Paris"
+   },
+   "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20de%20Flore%20Paris",
+   "credit": "Arnaud 25, Wikimedia Commons, Public domain",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3ACaf%C3%A9_de_Flore.jpg"
+  },
+  "items": [
+   {
+    "category": {
+     "tr": "Kısa ceket (kahraman)",
+     "en": "Cropped jacket (hero)",
+     "fr": "Veste courte (pièce maîtresse)"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Gri kontrast yakalı kısa ceket",
+     "en": "Grey cropped jacket with contrast collar",
+     "fr": "Veste courte grise à col contrasté"
+    },
+    "price": 3499.3,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260005108005_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/gri-kontrast-yaka-ceket"
+   },
+   {
+    "category": {
+     "tr": "Yün balıkçı",
+     "en": "Wool turtleneck",
+     "fr": "Col roulé en laine"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Siyah yün içerikli balıkçı yaka triko",
+     "en": "Black wool-blend turtleneck",
+     "fr": "Col roulé noir en laine mélangée"
+    },
+    "price": 2799.3,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260050046001_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/siyah-yun-icerikli-balikci-yaka-triko-"
+   },
+   {
+    "category": {
+     "tr": "Flare pantolon",
+     "en": "Flared trousers",
+     "fr": "Pantalon évasé"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Siyah flare fit pantolon",
+     "en": "Black flared trousers",
+     "fr": "Pantalon évasé noir"
+    },
+    "price": 1599.2,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260003122001_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/siyah-flare-fit-pantolon-43825"
+   },
+   {
+    "category": {
+     "tr": "Stiletto bot",
+     "en": "Stiletto ankle boots",
+     "fr": "Bottines stiletto"
+    },
+    "brand": "Derimod",
+    "name": {
+     "tr": "Siyah fermuarlı ince topuklu sivri deri bot",
+     "en": "Black pointed zip leather stiletto boots",
+     "fr": "Bottines pointues zippées en cuir noir"
+    },
+    "price": 9599,
+    "image": "https://cdn.shopify.com/s/files/1/0742/8105/8617/files/4c85d826e78d6caed4a682b7d1117d3b_125b40f4-c07d-45db-a724-87ff4e9078e1.jpg?v=1791203132",
+    "url": "https://www.derimod.com.tr/products/kadin-siyah-fermuarli-ince-topuklu-deri-bot-af140005dv-5637145339"
+   },
+   {
+    "category": {
+     "tr": "Omuz çantası (ikon)",
+     "en": "Shoulder bag (icon)",
+     "fr": "Sac porté épaule (icône)"
+    },
+    "brand": "Alaïa (SSENSE)",
+    "name": {
+     "tr": "Black Le Teckel Small",
+     "en": "Black Le Teckel Small",
+     "fr": "Le Teckel Small noir"
+    },
+    "price": 2800,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/271483F048002_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/alaia/black-le-teckel-small-bag/253367523",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "Saat",
+     "en": "Watch",
+     "fr": "Montre"
+    },
+    "brand": "Audemars Piguet",
+    "name": {
+     "tr": "Royal Oak Selfwinding 34 mm, paslanmaz çelik, beyaz kadran (77450ST)",
+     "en": "Royal Oak Selfwinding 34 mm, stainless steel, white dial (77450ST)",
+     "fr": "Royal Oak Selfwinding 34 mm, acier, cadran blanc (77450ST)"
+    },
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/77450ST.OO.1361ST.02.html",
+    "note": {
+     "tr": "Fiyat talep üzerine (AP butikleri)",
+     "en": "Price on request (AP boutiques)",
+     "fr": "Prix sur demande (boutiques AP)"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "erkek-lacivert-bordo-burlington",
+  "date": "2026-12-08",
+  "title": {
+   "tr": "Erkek: Londra'da Aralık Alışverişi, Lacivert Örgü Ceket, Bordo Triko ve Gri",
+   "en": "Men: December Shopping in London, Navy Knit Blazer, Burgundy Knit and Grey",
+   "fr": "Homme : shopping de décembre à Londres, blazer en maille marine, maille bordeaux et gris"
+  },
+  "subtitle": {
+   "tr": "Paul Mescal",
+   "en": "Men · Paul Mescal",
+   "fr": "Homme · Paul Mescal"
+  },
+  "gender": "erkek",
+  "formula": {
+   "tr": "Lacivert merino örgü ceketi bordo yarım fermuarlı trikonun üstüne giy, gri pantolonla dengele, püsküllü siyah loaferla bitir; çelik AP Royal Oak ile Paul Mescal'ın rahat ama özenli şehir duruşunu kur. Londra'da Burlington Arcade'de bir aralık öğleden sonrası.",
+   "en": "Wear the navy merino knit blazer over a burgundy half-zip knit, balance it with grey trousers and finish with black tassel loafers; build Paul Mescal's relaxed but considered city look with a steel AP Royal Oak. A December afternoon in London's Burlington Arcade.",
+   "fr": "Portez le blazer en maille de mérinos marine sur une maille demi-zippée bordeaux, équilibrez avec un pantalon gris et terminez par des loafers noirs à pampilles ; composez l'allure citadine, détendue mais soignée, de Paul Mescal avec une AP Royal Oak en acier. Un après-midi de décembre dans la Burlington Arcade à Londres."
+  },
+  "image": "/looks/erkek-lacivert-bordo-burlington.jpg",
+  "tags": [
+   "everyday-luxury"
+  ],
+  "place": {
+   "label": {
+    "tr": "Burlington Arcade · Londra",
+    "en": "Burlington Arcade · London",
+    "fr": "Burlington Arcade · Londres"
+   },
+   "url": "https://www.google.com/maps/search/?api=1&query=Burlington%20Arcade%20London",
+   "credit": "Gryffindor, Wikimedia Commons, CC BY-SA 3.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3ABurlington_Arcade_2444.JPG"
+  },
+  "items": [
+   {
+    "category": {
+     "tr": "Örgü ceket (kahraman)",
+     "en": "Knit blazer (hero)",
+     "fr": "Blazer en maille (pièce maîtresse)"
+    },
+    "brand": "Bluemint",
+    "name": {
+     "tr": "Lincoln dark navy ekstra ince merino örgü ceket",
+     "en": "Lincoln dark navy extra-fine merino knit blazer",
+     "fr": "Blazer en maille de mérinos extra-fin Lincoln marine"
+    },
+    "price": 12800,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/BM62048989MW-155-1.jpg?v=1794838596",
+    "url": "https://www.bluemint.com/products/lincoln-dark-navy-ceket"
+   },
+   {
+    "category": {
+     "tr": "Yarım fermuarlı triko",
+     "en": "Half-zip knit",
+     "fr": "Maille demi-zippée"
+    },
+    "brand": "Bluemint",
+    "name": {
+     "tr": "Nelson bordo yarım fermuarlı triko",
+     "en": "Nelson burgundy half-zip knit",
+     "fr": "Maille demi-zippée Nelson bordeaux"
+    },
+    "price": 6200,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/BM62020347MW-407-1_add2b8e3-39a6-496d-83e7-3c78f0ad30c1.jpg?v=1794838536",
+    "url": "https://www.bluemint.com/products/nelson-burgundy-triko"
+   },
+   {
+    "category": {
+     "tr": "Pantolon",
+     "en": "Trousers",
+     "fr": "Pantalon"
+    },
+    "brand": "Bluemint",
+    "name": {
+     "tr": "Brayden space grey pantolon",
+     "en": "Brayden space grey trousers",
+     "fr": "Pantalon Brayden gris"
+    },
+    "price": 5900,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/BM620091026MW-1238-1.jpg?v=1794838496",
+    "url": "https://www.bluemint.com/products/brayden-space-grey-pantolon"
+   },
+   {
+    "category": {
+     "tr": "Püsküllü loafer",
+     "en": "Tassel loafers",
+     "fr": "Loafers à pampilles"
+    },
+    "brand": "Derimod",
+    "name": {
+     "tr": "Siyah püsküllü deri loafer",
+     "en": "Black leather tassel loafers",
+     "fr": "Loafers à pampilles en cuir noir"
+    },
+    "price": 5999,
+    "image": "https://cdn.shopify.com/s/files/1/0742/8105/8617/files/1c7aa4fa9817ba095753434a8ff3db24.jpg?v=1785702036",
+    "url": "https://www.derimod.com.tr/products/erkek-siyah-puskullu-deri-casual-loafer-wm710025dv-5637145339",
+    "note": {
+     "tr": "7.499 → 5.999 TL (%20) · 8.12 itibarıyla sitede",
+     "en": "7,499 → 5,999 TL (20%) · on site as of 8 Dec",
+     "fr": "7 499 → 5 999 TL (20 %) · sur le site au 8 déc."
+    }
+   },
+   {
+    "category": {
+     "tr": "Saat",
+     "en": "Watch",
+     "fr": "Montre"
+    },
+    "brand": "Audemars Piguet",
+    "name": {
+     "tr": "Royal Oak Selfwinding 41 mm, paslanmaz çelik, gri kadran (15510ST)",
+     "en": "Royal Oak Selfwinding 41 mm, stainless steel, grey dial (15510ST)",
+     "fr": "Royal Oak Selfwinding 41 mm, acier, cadran gris (15510ST)"
+    },
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/15510ST.OO.1320ST.10.html",
+    "note": {
+     "tr": "Fiyat talep üzerine (AP butikleri)",
+     "en": "Price on request (AP boutiques)",
+     "fr": "Prix sur demande (boutiques AP)"
+    }
+   }
+  ]
+ }
+]
