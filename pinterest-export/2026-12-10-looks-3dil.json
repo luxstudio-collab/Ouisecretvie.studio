@@ -1,0 +1,416 @@
+[
+ {
+  "slug": "serenay-fildisi-saten-dolmabahce",
+  "date": "2026-12-10",
+  "title": {
+   "tr": "Dolmabahçe'de Fildişi Gece: Saten Bluz, Kadife Pantolon ve Altın Chloé",
+   "en": "An Ivory Evening at Dolmabahçe: Satin Blouse, Velvet Trousers and a Gold Chloé",
+   "fr": "Une soirée ivoire à Dolmabahçe : blouse en satin, pantalon en velours et Chloé dorée"
+  },
+  "subtitle": {
+   "tr": "Serenay Sarıkaya",
+   "en": "Serenay Sarıkaya",
+   "fr": "Serenay Sarıkaya"
+  },
+  "gender": "kadin",
+  "formula": {
+   "tr": "Fildişi saten bluzu kemerli ekru kadife pantolona sok, dantel işlemeli altın Faiz stilettoya bas, altın zincirli Chloé Horse çantayı koluna al; Bottega Veneta altın damla küpe ve Drop bilezik, sarı altın AP Royal Oak Mini ile Serenay Sarıkaya'nın fildişi zarafetini kur. Dolmabahçe Sarayı'nın Boğaz'a bakan kapısında bir kış gecesi.",
+   "en": "Tuck the ivory satin blouse into belted ecru velvet trousers, step into lace-embellished gold Faiz stilettos and carry the gold-chain Chloé Horse bag; build Serenay Sarıkaya's ivory elegance with Bottega Veneta gold drop earrings, the Drop bracelet and a yellow gold AP Royal Oak Mini. A winter night at Dolmabahçe Palace's Bosphorus gate.",
+   "fr": "Rentrez la blouse en satin ivoire dans un pantalon en velours écru ceinturé, chaussez les escarpins Faiz dorés à dentelle et portez le sac Chloé Horse à chaîne dorée ; composez l'élégance ivoire de Serenay Sarıkaya avec les pendants dorés Bottega Veneta, le bracelet Drop et une AP Royal Oak Mini en or jaune. Une nuit d'hiver à la porte du Bosphore du palais de Dolmabahçe."
+  },
+  "image": "/looks/serenay-fildisi-saten-dolmabahce.jpg",
+  "tags": [
+   "designer-picks"
+  ],
+  "place": {
+   "label": {
+    "tr": "Dolmabahçe Sarayı · İstanbul",
+    "en": "Dolmabahçe Palace · Istanbul",
+    "fr": "Palais de Dolmabahçe · Istanbul"
+   },
+   "url": "https://www.google.com/maps/search/?api=1&query=Dolmabah%C3%A7e%20Palace%20Istanbul",
+   "credit": "DavidConFran, Wikimedia Commons, CC BY-SA 3.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3ADolmabah%C3%A7e_Palace.JPG"
+  },
+  "items": [
+   {
+    "category": {
+     "tr": "Saten bluz (kahraman)",
+     "en": "Satin blouse (hero)",
+     "fr": "Blouse en satin (pièce maîtresse)"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Ekru saten yüzeyli vatkalı bluz",
+     "en": "Ecru satin-finish shoulder-pad blouse",
+     "fr": "Blouse écrue satinée à épaulettes"
+    },
+    "price": 1499.7,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/SS26/Koleksiyon/IS1260006167AB1_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/ekru-saten-yuzeyli-vatkali-bluz"
+   },
+   {
+    "category": {
+     "tr": "Kadife pantolon",
+     "en": "Velvet trousers",
+     "fr": "Pantalon en velours"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Ekru kemerli kadife pantolon",
+     "en": "Ecru belted velvet trousers",
+     "fr": "Pantalon en velours écru ceinturé"
+    },
+    "price": 2999.5,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260003222018_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/ekru-kemerli-kadife-pantolon"
+   },
+   {
+    "category": {
+     "tr": "Stiletto",
+     "en": "Stilettos",
+     "fr": "Escarpins"
+    },
+    "brand": "Jimmy Choo (SSENSE)",
+    "name": {
+     "tr": "Gold Faiz 100, dantel işlemeli bilekten bantlı",
+     "en": "Gold Faiz 100, lace-embellished ankle strap",
+     "fr": "Faiz 100 dorés, bride cheville et dentelle"
+    },
+    "price": 1750,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/271528F122066_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/jimmy-choo/gold-faiz-100-heels/412220335",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "Zincirli çanta (ikon)",
+     "en": "Chain bag (icon)",
+     "fr": "Sac à chaîne (icône)"
+    },
+    "brand": "Chloé (SSENSE)",
+    "name": {
+     "tr": "Gold Chain Horse omuz çantası",
+     "en": "Gold Chain Horse shoulder bag",
+     "fr": "Sac Chain Horse doré"
+    },
+    "price": 3900,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/271338F048003_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/chloe/gold-chain-horse-shoulder-bag/172573470",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "Damla küpe",
+     "en": "Drop earrings",
+     "fr": "Pendants"
+    },
+    "brand": "Bottega Veneta (SSENSE)",
+    "name": {
+     "tr": "Gold Small Drop küpe",
+     "en": "Gold Small Drop earrings",
+     "fr": "Pendants Small Drop dorés"
+    },
+    "price": 880,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/242798F022008_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/bottega-veneta/gold-small-drop-earrings/15930981",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "Kelepçe",
+     "en": "Cuff",
+     "fr": "Manchette"
+    },
+    "brand": "Bottega Veneta (SSENSE)",
+    "name": {
+     "tr": "Drop bilezik, altın",
+     "en": "Drop bracelet, gold",
+     "fr": "Bracelet Drop, doré"
+    },
+    "price": 2000,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/252798F020001_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/bottega-veneta/drop-bracelet/17966531",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "Saat",
+     "en": "Watch",
+     "fr": "Montre"
+    },
+    "brand": "Audemars Piguet",
+    "name": {
+     "tr": "Royal Oak Mini Frosted Gold 23 mm, sarı altın (67630BA)",
+     "en": "Royal Oak Mini Frosted Gold 23 mm, yellow gold (67630BA)",
+     "fr": "Royal Oak Mini Frosted Gold 23 mm, or jaune (67630BA)"
+    },
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/67630BA.OO.1312BA.03-B.html",
+    "note": {
+     "tr": "Fiyat talep üzerine (AP butikleri)",
+     "en": "Price on request (AP boutiques)",
+     "fr": "Prix sur demande (boutiques AP)"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "sporty-pembe-gri-luxembourg",
+  "date": "2026-12-10",
+  "title": {
+   "tr": "Luxembourg Bahçesi'nde Pazar: Pembe İnci İşlemeli Triko, Gri Kapüşonlu ve Gazelle",
+   "en": "Sunday in the Luxembourg Gardens: Pink Pearl-Embellished Knit, Grey Hoodie and Gazelles",
+   "fr": "Dimanche au jardin du Luxembourg : maille rose perlée, sweat à capuche gris et Gazelle"
+  },
+  "subtitle": {
+   "tr": "Sporty şık",
+   "en": "Sporty chic",
+   "fr": "Sport chic"
+  },
+  "gender": "kadin",
+  "formula": {
+   "tr": "İnci işlemeli pembe kısa kollu trikoyu gri balon kapüşonlunun altına giy, pileli etek katmanlı gri geniş paçayla sporu şıklaştır, pembe Gazelle Indoor'a bas, pudra Punch tote'u omzuna al; pembe altın AP ile Luxembourg Bahçesi'nde pazar yürüyüşü. Gri ve pudra pembe, ton ton.",
+   "en": "Wear the pearl-embellished pink short-sleeve knit under a grey balloon hoodie, dress up the sport with grey wide-leg trousers layered with a pleated skirt panel, step into pink Gazelle Indoors and carry the blush Punch tote; a Sunday walk in the Luxembourg Gardens with a rose gold AP. Grey and blush pink, tone on tone.",
+   "fr": "Portez la maille rose à manches courtes perlée sous un sweat à capuche gris ballon, habillez le sport avec un pantalon large gris superposé d'un pan plissé, chaussez des Gazelle Indoor roses et portez le cabas Punch rose poudré ; une promenade dominicale au jardin du Luxembourg avec une AP en or rose. Gris et rose poudré, ton sur ton."
+  },
+  "image": "/looks/sporty-pembe-gri-luxembourg.jpg",
+  "tags": [
+   "affordable-finds"
+  ],
+  "place": {
+   "label": {
+    "tr": "Jardin du Luxembourg · Paris",
+    "en": "Luxembourg Gardens · Paris",
+    "fr": "Jardin du Luxembourg · Paris"
+   },
+   "url": "https://www.google.com/maps/search/?api=1&query=Jardin%20du%20Luxembourg%20Paris",
+   "credit": "Daderot, Wikimedia Commons, Public domain",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3AJardin_du_Luxembourg_-_Medici_Fountain_in_winter.JPG"
+  },
+  "items": [
+   {
+    "category": {
+     "tr": "İnci işlemeli triko (kahraman)",
+     "en": "Pearl-embellished knit (hero)",
+     "fr": "Maille perlée (pièce maîtresse)"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Pembe suni inci işlemeli kontrast biyeli triko",
+     "en": "Pink faux-pearl-embellished knit with contrast piping",
+     "fr": "Maille rose perlée à liserés contrastés"
+    },
+    "price": 2499.5,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260050196039_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/pembe-suni-inci-islemeli-kontrast-biyeli-triko"
+   },
+   {
+    "category": {
+     "tr": "Kapüşonlu sweatshirt",
+     "en": "Hoodie",
+     "fr": "Sweat à capuche"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Gri kapüşonlu balon sweatshirt",
+     "en": "Grey balloon hoodie",
+     "fr": "Sweat à capuche ballon gris"
+    },
+    "price": 1999.5,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260091122126_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/gri-kapusonlu-balon-sweatshirt"
+   },
+   {
+    "category": {
+     "tr": "Katmanlı geniş paça",
+     "en": "Layered wide-leg trousers",
+     "fr": "Pantalon large superposé"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Gri çift parça görünümlü wide leg pantolon (pileli etek katmanı)",
+     "en": "Grey two-piece-look wide-leg trousers (pleated skirt layer)",
+     "fr": "Pantalon large gris effet deux pièces (pan plissé)"
+    },
+    "price": 6399.2,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260003329126_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/gri-cift-parca-wide-leg-pantolon"
+   },
+   {
+    "category": {
+     "tr": "Sneaker",
+     "en": "Sneakers",
+     "fr": "Baskets"
+    },
+    "brand": "adidas Originals (SSENSE)",
+    "name": {
+     "tr": "Pink Gazelle Indoor",
+     "en": "Pink Gazelle Indoor",
+     "fr": "Gazelle Indoor roses"
+    },
+    "price": 113,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/262751F128116_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/adidas-originals/pink-gazelle-indoor-sneakers/318621306",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "Tote",
+     "en": "Tote",
+     "fr": "Cabas"
+    },
+    "brand": "Alexander Wang (SSENSE)",
+    "name": {
+     "tr": "Pink Punch Small Tote, ton sür ton logo",
+     "en": "Pink Punch Small Tote, tonal logo",
+     "fr": "Cabas Punch Small rose, logo ton sur ton"
+    },
+    "price": 455,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/271187F049006_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/alexander-wang/pink-punch-detachable-strap-small-tote/808034693",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "Saat",
+     "en": "Watch",
+     "fr": "Montre"
+    },
+    "brand": "Audemars Piguet",
+    "name": {
+     "tr": "Royal Oak Selfwinding 34 mm, 18 ayar pembe altın (77450OR)",
+     "en": "Royal Oak Selfwinding 34 mm, 18k rose gold (77450OR)",
+     "fr": "Royal Oak Selfwinding 34 mm, or rose 18 carats (77450OR)"
+    },
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/77450OR.OO.1361OR.01.html",
+    "note": {
+     "tr": "Fiyat talep üzerine (AP butikleri)",
+     "en": "Price on request (AP boutiques)",
+     "fr": "Prix sur demande (boutiques AP)"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "erkek-siyah-ekru-montenapoleone",
+  "date": "2026-12-10",
+  "title": {
+   "tr": "Erkek: Milano'da Montenapoleone, Siyah Ceket, Ekru Triko ve Chelsea",
+   "en": "Men: Montenapoleone in Milan, Black Jacket, Ecru Knit and Chelseas",
+   "fr": "Homme : Montenapoleone à Milan, veste noire, maille écrue et Chelsea"
+  },
+  "subtitle": {
+   "tr": "Jeremy Allen White",
+   "en": "Men · Jeremy Allen White",
+   "fr": "Homme · Jeremy Allen White"
+  },
+  "gender": "erkek",
+  "formula": {
+   "tr": "Siyah düz kesim ceketi ekru pamuk trikonun üstüne aç, siyah pantolonla kontrastı keskinleştir, sade siyah Chelsea botla bitir; çelik AP Royal Oak ile Jeremy Allen White'ın sade deri ve tek renk triko formülünü kur. Milano'da Via Montenapoleone'de bir aralık akşamüstü.",
+   "en": "Open the black straight-cut jacket over an ecru cotton knit, sharpen the contrast with black trousers and finish with clean black Chelsea boots; build Jeremy Allen White's simple jacket-and-solid-knit formula with a steel AP Royal Oak. A December evening on Via Montenapoleone in Milan.",
+   "fr": "Ouvrez la veste noire droite sur une maille de coton écrue, accentuez le contraste avec un pantalon noir et terminez par des Chelsea noires épurées ; composez la formule veste et maille unie de Jeremy Allen White avec une AP Royal Oak en acier. Un soir de décembre via Montenapoleone à Milan."
+  },
+  "image": "/looks/erkek-siyah-ekru-montenapoleone.jpg",
+  "tags": [
+   "affordable-finds"
+  ],
+  "place": {
+   "label": {
+    "tr": "Via Montenapoleone · Milano",
+    "en": "Via Montenapoleone · Milan",
+    "fr": "Via Montenapoleone · Milan"
+   },
+   "url": "https://www.google.com/maps/search/?api=1&query=Via%20Montenapoleone%20Milano",
+   "credit": "FlavMi, Wikimedia Commons, CC BY-SA 3.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3AVia_Monte_Napoleone%2C_Milan%2C_Italy.jpg"
+  },
+  "items": [
+   {
+    "category": {
+     "tr": "Ceket (kahraman)",
+     "en": "Jacket (hero)",
+     "fr": "Veste (pièce maîtresse)"
+    },
+    "brand": "Bluemint",
+    "name": {
+     "tr": "Neil siyah düz kesim ceket",
+     "en": "Neil black straight-cut jacket",
+     "fr": "Veste droite Neil noire"
+    },
+    "price": 10200,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/BM62048477MW-111-1.jpg?v=1794838563",
+    "url": "https://www.bluemint.com/products/neil-black-ceket"
+   },
+   {
+    "category": {
+     "tr": "Pamuk triko",
+     "en": "Cotton knit",
+     "fr": "Maille en coton"
+    },
+    "brand": "Bluemint",
+    "name": {
+     "tr": "Gabin ekru saf pamuk triko",
+     "en": "Gabin ecru pure cotton knit",
+     "fr": "Maille Gabin écrue pur coton"
+    },
+    "price": 5200,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/BM620201015MW-722-1.jpg?v=1794838522",
+    "url": "https://www.bluemint.com/products/gabin-ecru-triko"
+   },
+   {
+    "category": {
+     "tr": "Pantolon",
+     "en": "Trousers",
+     "fr": "Pantalon"
+    },
+    "brand": "Bluemint",
+    "name": {
+     "tr": "Slade siyah pantolon",
+     "en": "Slade black trousers",
+     "fr": "Pantalon Slade noir"
+    },
+    "price": 7200,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/SLADE-BLACK-1.jpg?v=1796285632",
+    "url": "https://www.bluemint.com/products/slade-black-pantolon"
+   },
+   {
+    "category": {
+     "tr": "Chelsea bot",
+     "en": "Chelsea boots",
+     "fr": "Chelsea"
+    },
+    "brand": "Derimod",
+    "name": {
+     "tr": "Siyah deri casual Chelsea bot",
+     "en": "Black leather Chelsea boots",
+     "fr": "Chelsea en cuir noir"
+    },
+    "price": 6999,
+    "image": "https://cdn.shopify.com/s/files/1/0742/8105/8617/files/1c2b8f47b7b1813d1766902a89f86cfa.jpg?v=1795176567",
+    "url": "https://www.derimod.com.tr/products/erkek-siyah-deri-casual-chelsea-bot-wm650009dv-5637145339"
+   },
+   {
+    "category": {
+     "tr": "Saat",
+     "en": "Watch",
+     "fr": "Montre"
+    },
+    "brand": "Audemars Piguet",
+    "name": {
+     "tr": "Royal Oak Selfwinding 41 mm, paslanmaz çelik, gri kadran (15510ST)",
+     "en": "Royal Oak Selfwinding 41 mm, stainless steel, grey dial (15510ST)",
+     "fr": "Royal Oak Selfwinding 41 mm, acier, cadran gris (15510ST)"
+    },
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/15510ST.OO.1320ST.10.html",
+    "note": {
+     "tr": "Fiyat talep üzerine (AP butikleri)",
+     "en": "Price on request (AP boutiques)",
+     "fr": "Prix sur demande (boutiques AP)"
+    }
+   }
+  ]
+ }
+]
