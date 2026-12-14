@@ -1,0 +1,375 @@
+[
+ {
+  "slug": "tuba-lacivert-kadife-garnier",
+  "date": "2026-12-11",
+  "title": {
+   "tr": "Opéra Garnier'de Lacivert: Kadife Ceket, Jakarlı Midi Elbise ve Altın Fiyonk",
+   "en": "Navy at the Opéra Garnier: Velvet Jacket, Jacquard Midi Dress and Gold Bows",
+   "fr": "Marine à l'Opéra Garnier : veste en velours, robe midi jacquard et nœuds dorés"
+  },
+  "subtitle": {
+   "tr": "Tuba Büyüküstün",
+   "en": "Tuba Büyüküstün",
+   "fr": "Tuba Büyüküstün"
+  },
+  "gender": "kadin",
+  "formula": {
+   "tr": "Altın düğmeli lacivert kadife ceketi çiçek jakarlı lacivert midi elbisenin üstüne al, üç fiyonklu altın pump'a bas, siyah Voyou pochette'i eline al; sarı altın AP Royal Oak Mini ile Tuba Büyüküstün'ün sade, az aksesuarlı lacivert zarafetini kur. Paris'te Opéra Garnier'de bir bale gecesi.",
+   "en": "Layer the gold-buttoned navy velvet jacket over a navy floral jacquard midi dress, step into triple-bow gold pumps and hold the black Voyou pochette; build Tuba Büyüküstün's pared-back, lightly accessorised navy elegance with a yellow gold AP Royal Oak Mini. A ballet night at the Opéra Garnier in Paris.",
+   "fr": "Superposez la veste en velours marine à boutons dorés sur une robe midi jacquard fleurie marine, chaussez les escarpins dorés à trois nœuds et prenez la pochette Voyou noire ; composez l'élégance marine, sobre et peu accessoirisée, de Tuba Büyüküstün avec une AP Royal Oak Mini en or jaune. Une soirée de ballet à l'Opéra Garnier à Paris."
+  },
+  "image": "/looks/tuba-lacivert-kadife-garnier.jpg",
+  "tags": [
+   "designer-picks"
+  ],
+  "place": {
+   "label": {
+    "tr": "Opéra Garnier · Paris",
+    "en": "Opéra Garnier · Paris",
+    "fr": "Opéra Garnier · Paris"
+   },
+   "url": "https://www.google.com/maps/search/?api=1&query=Opera%20Garnier%20Paris",
+   "credit": "Jastrow, Wikimedia Commons, Public domain",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3AFacade_opera_Garnier.jpg"
+  },
+  "items": [
+   {
+    "category": {
+     "tr": "Kadife ceket (kahraman)",
+     "en": "Velvet jacket (hero)",
+     "fr": "Veste en velours (pièce maîtresse)"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Lacivert karma aksesuarlı kadife ceket, altın düğmeler",
+     "en": "Navy velvet jacket with mixed trims and gold buttons",
+     "fr": "Veste en velours marine, garnitures mixtes, boutons dorés"
+    },
+    "price": 10399.2,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260005158015_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/lacivert-karma-aksesuarli-kadife-ceket"
+   },
+   {
+    "category": {
+     "tr": "Jakarlı midi elbise",
+     "en": "Jacquard midi dress",
+     "fr": "Robe midi jacquard"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Lacivert çiçek jakarlı midi elbise, kuşaklı",
+     "en": "Navy floral jacquard midi dress, belted",
+     "fr": "Robe midi jacquard fleurie marine, ceinturée"
+    },
+    "price": 6999.5,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/SS26/Koleksiyon/IS1260002623015_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/lacivert-floral-jakarli-midi-elbise",
+    "note": {
+     "tr": "Bazı bedenler tükendi (11.12)",
+     "en": "Some sizes sold out (11 Dec)",
+     "fr": "Certaines tailles épuisées (11 déc.)"
+    }
+   },
+   {
+    "category": {
+     "tr": "Fiyonklu pump",
+     "en": "Bow pumps",
+     "fr": "Escarpins à nœuds"
+    },
+    "brand": "All-In (SSENSE)",
+    "name": {
+     "tr": "Gold Triple Bow Pump",
+     "en": "Gold Triple Bow Pump",
+     "fr": "Escarpins Triple Bow dorés"
+    },
+    "price": 1020,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/262098F122001_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/all-in/gold-triple-bow-pump-heels/19719961",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "Pochette (ikon)",
+     "en": "Pochette (icon)",
+     "fr": "Pochette (icône)"
+    },
+    "brand": "Givenchy (SSENSE)",
+    "name": {
+     "tr": "Black Voyou Pochette",
+     "en": "Black Voyou Pochette",
+     "fr": "Pochette Voyou noire"
+    },
+    "price": 1200,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/262278F048011_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/givenchy/black-voyou-pochette-bag/19717961",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "Saat",
+     "en": "Watch",
+     "fr": "Montre"
+    },
+    "brand": "Audemars Piguet",
+    "name": {
+     "tr": "Royal Oak Mini Frosted Gold 23 mm, sarı altın (67630BA)",
+     "en": "Royal Oak Mini Frosted Gold 23 mm, yellow gold (67630BA)",
+     "fr": "Royal Oak Mini Frosted Gold 23 mm, or jaune (67630BA)"
+    },
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/67630BA.OO.1312BA.03-B.html",
+    "note": {
+     "tr": "Fiyat talep üzerine (AP butikleri)",
+     "en": "Price on request (AP boutiques)",
+     "fr": "Prix sur demande (boutiques AP)"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "panodan-ekru-peplum-hirka-nyhavn",
+  "date": "2026-12-11",
+  "title": {
+   "tr": "Panodan: Ekru Peplum Hırka, Gri Pileli Pantolon ve Püsküllü Süet Çanta",
+   "en": "From the Board: Ecru Peplum Cardigan, Grey Pleated Trousers and a Fringed Suede Bag",
+   "fr": "Du tableau : cardigan péplum écru, pantalon à pinces gris et sac en daim à franges"
+  },
+  "subtitle": {
+   "tr": "Panodan",
+   "en": "From the board",
+   "fr": "Du tableau"
+  },
+  "gender": "kadin",
+  "formula": {
+   "tr": "Altın düğmeli ekru örgü peplum hırkayı çift kemerli açık gri pantolonla giy, Alaïa file babetle hafiflet, vizon püsküllü süet çantayı koluna al; pembe altın AP ile panodaki krem püsküllü hırka pininin yumuşak, ton ton kış formülünü kur. Kopenhag'da Nyhavn'da karlı bir sabah.",
+   "en": "Wear the gold-buttoned ecru knit peplum cardigan with double-belted light grey trousers, lighten it with Alaïa fishnet ballet flats and carry the mink fringed suede bag; recreate the soft, tone-on-tone winter formula of the cream fringed cardigan pin from the board with a rose gold AP. A snowy morning at Nyhavn in Copenhagen.",
+   "fr": "Portez le cardigan péplum en maille écrue à boutons dorés avec un pantalon gris clair à double ceinture, allégez avec les ballerines résille Alaïa et prenez le sac en daim vison à franges ; recréez la formule d'hiver douce, ton sur ton, de l'épingle du cardigan crème à franges avec une AP en or rose. Un matin enneigé à Nyhavn, Copenhague."
+  },
+  "image": "/looks/panodan-ekru-peplum-hirka-nyhavn.jpg",
+  "tags": [
+   "quiet-luxury"
+  ],
+  "place": {
+   "label": {
+    "tr": "Nyhavn · Kopenhag",
+    "en": "Nyhavn · Copenhagen",
+    "fr": "Nyhavn · Copenhague"
+   },
+   "url": "https://www.google.com/maps/search/?api=1&query=Nyhavn%20Copenhagen",
+   "credit": "Leif Jørgensen, Wikimedia Commons, CC BY-SA 4.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3AWinter_in_Nyhavn_01.jpg"
+  },
+  "items": [
+   {
+    "category": {
+     "tr": "Peplum hırka (kahraman)",
+     "en": "Peplum cardigan (hero)",
+     "fr": "Cardigan péplum (pièce maîtresse)"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Ekru örgü peplum hırka, altın düğmeler",
+     "en": "Ecru knit peplum cardigan, gold buttons",
+     "fr": "Cardigan péplum en maille écrue, boutons dorés"
+    },
+    "price": 5599.3,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260150154180_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/ekru-hirka",
+    "note": {
+     "tr": "Bazı bedenler tükendi (11.12)",
+     "en": "Some sizes sold out (11 Dec)",
+     "fr": "Certaines tailles épuisées (11 déc.)"
+    }
+   },
+   {
+    "category": {
+     "tr": "Pileli pantolon",
+     "en": "Pleated trousers",
+     "fr": "Pantalon à pinces"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Açık gri çift kemerli pantolon",
+     "en": "Light grey double-belted trousers",
+     "fr": "Pantalon gris clair à double ceinture"
+    },
+    "price": 2999.5,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260003294090_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/bej-cift-kemerli-pantolon"
+   },
+   {
+    "category": {
+     "tr": "File babet",
+     "en": "Fishnet ballet flats",
+     "fr": "Ballerines résille"
+    },
+    "brand": "Alaïa (SSENSE)",
+    "name": {
+     "tr": "Beige Fishnet Ballet Flats",
+     "en": "Beige Fishnet Ballet Flats",
+     "fr": "Ballerines résille beiges"
+    },
+    "price": 990,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/271483F118008_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/alaia/beige-fishnet-ballet-flats/530341919",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "Püsküllü süet çanta",
+     "en": "Fringed suede bag",
+     "fr": "Sac en daim à franges"
+    },
+    "brand": "Derimod",
+    "name": {
+     "tr": "Vizon püsküllü süet deri kol çantası",
+     "en": "Mink fringed suede shoulder bag",
+     "fr": "Sac en daim vison à franges"
+    },
+    "price": 10499,
+    "image": "https://cdn.shopify.com/s/files/1/0742/8105/8617/files/1a190b3b3585c8b542fc085f208f08b4_601050bf-eb87-4b59-bbac-bb89a4f3a214.jpg?v=1794318804",
+    "url": "https://www.derimod.com.tr/products/kadin-vizon-puskullu-suet-deri-kol-cantasi-wb610004ds-5637145755"
+   },
+   {
+    "category": {
+     "tr": "Saat",
+     "en": "Watch",
+     "fr": "Montre"
+    },
+    "brand": "Audemars Piguet",
+    "name": {
+     "tr": "Royal Oak Selfwinding 34 mm, 18 ayar pembe altın (77450OR)",
+     "en": "Royal Oak Selfwinding 34 mm, 18k rose gold (77450OR)",
+     "fr": "Royal Oak Selfwinding 34 mm, or rose 18 carats (77450OR)"
+    },
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/77450OR.OO.1361OR.01.html",
+    "note": {
+     "tr": "Fiyat talep üzerine (AP butikleri)",
+     "en": "Price on request (AP boutiques)",
+     "fr": "Prix sur demande (boutiques AP)"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "erkek-kahve-gri-edinburgh",
+  "date": "2026-12-11",
+  "title": {
+   "tr": "Erkek: Edinburgh'da Kış, Kahve Ceket, Bej Melanj Triko ve Antrasit",
+   "en": "Men: Winter in Edinburgh, Brown Jacket, Beige Melange Knit and Anthracite",
+   "fr": "Homme : l'hiver à Édimbourg, veste marron, maille beige chinée et anthracite"
+  },
+  "subtitle": {
+   "tr": "Paul Mescal",
+   "en": "Men · Paul Mescal",
+   "fr": "Homme · Paul Mescal"
+  },
+  "gender": "erkek",
+  "formula": {
+   "tr": "Kahve düz kesim ceketi bej melanj trikonun üstüne giy, antrasit pantolonla dengele, kahve deri Chelsea botla bitir; pembe altın AP Royal Oak ile Paul Mescal'ın rahat, sıcak tonlu kış formülünü kur. Edinburgh'da Victoria Street'te bir aralık öğleden sonrası.",
+   "en": "Wear the brown straight-cut jacket over a beige melange knit, balance it with anthracite trousers and finish with brown leather Chelsea boots; build Paul Mescal's relaxed, warm-toned winter formula with a rose gold AP Royal Oak. A December afternoon on Victoria Street in Edinburgh.",
+   "fr": "Portez la veste droite marron sur une maille beige chinée, équilibrez avec un pantalon anthracite et terminez par des Chelsea en cuir marron ; composez la formule d'hiver détendue et chaleureuse de Paul Mescal avec une AP Royal Oak en or rose. Un après-midi de décembre sur Victoria Street à Édimbourg."
+  },
+  "image": "/looks/erkek-kahve-gri-edinburgh.jpg",
+  "tags": [
+   "affordable-finds"
+  ],
+  "place": {
+   "label": {
+    "tr": "Victoria Street · Edinburgh",
+    "en": "Victoria Street · Edinburgh",
+    "fr": "Victoria Street · Édimbourg"
+   },
+   "url": "https://www.google.com/maps/search/?api=1&query=Victoria%20Street%20Edinburgh",
+   "credit": "Ralf Steinberger, Wikimedia Commons, CC BY 2.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3AVictoria_Street_in_Edinburgh%2C_Scotland%2C_United_Kingdom_-_50436347402.jpg"
+  },
+  "items": [
+   {
+    "category": {
+     "tr": "Ceket (kahraman)",
+     "en": "Jacket (hero)",
+     "fr": "Veste (pièce maîtresse)"
+    },
+    "brand": "Bluemint",
+    "name": {
+     "tr": "Neil kahve düz kesim ceket",
+     "en": "Neil brown straight-cut jacket",
+     "fr": "Veste droite Neil marron"
+    },
+    "price": 10200,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/BM62048477MW-221-1.jpg?v=1794838593",
+    "url": "https://www.bluemint.com/products/neil-brown-ceket"
+   },
+   {
+    "category": {
+     "tr": "Melanj triko",
+     "en": "Melange knit",
+     "fr": "Maille chinée"
+    },
+    "brand": "Bluemint",
+    "name": {
+     "tr": "Ken bej melanj triko",
+     "en": "Ken beige melange knit",
+     "fr": "Maille Ken beige chinée"
+    },
+    "price": 5900,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/BM62020474MW-1248-1.jpg?v=1794838576",
+    "url": "https://www.bluemint.com/products/ken-beige-melange-triko"
+   },
+   {
+    "category": {
+     "tr": "Pantolon",
+     "en": "Trousers",
+     "fr": "Pantalon"
+    },
+    "brand": "Bluemint",
+    "name": {
+     "tr": "Gage antrasit pantolon",
+     "en": "Gage anthracite trousers",
+     "fr": "Pantalon Gage anthracite"
+    },
+    "price": 6400,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/BM620091025MW-500-1_2233848c-dc57-4f4a-8e27-60821178c804.jpg?v=1794838494",
+    "url": "https://www.bluemint.com/products/gage-anthracite-pantolon"
+   },
+   {
+    "category": {
+     "tr": "Chelsea bot",
+     "en": "Chelsea boots",
+     "fr": "Chelsea"
+    },
+    "brand": "Derimod",
+    "name": {
+     "tr": "Kahverengi deri Chelsea bot",
+     "en": "Brown leather Chelsea boots",
+     "fr": "Chelsea en cuir marron"
+    },
+    "price": 6999,
+    "image": "https://cdn.shopify.com/s/files/1/0742/8105/8617/files/87b486df7f96e7655be4f64a2dff69ca_f61734e3-228b-41da-affc-d35ed30c0351.jpg?v=1795176445",
+    "url": "https://www.derimod.com.tr/products/erkek-kahverengi-deri-chelsea-bot-wm650005dv-5637145360"
+   },
+   {
+    "category": {
+     "tr": "Saat",
+     "en": "Watch",
+     "fr": "Montre"
+    },
+    "brand": "Audemars Piguet",
+    "name": {
+     "tr": "Royal Oak Selfwinding 34 mm, 18 ayar pembe altın (77450OR)",
+     "en": "Royal Oak Selfwinding 34 mm, 18k rose gold (77450OR)",
+     "fr": "Royal Oak Selfwinding 34 mm, or rose 18 carats (77450OR)"
+    },
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/77450OR.OO.1361OR.01.html",
+    "note": {
+     "tr": "Fiyat talep üzerine (AP butikleri)",
+     "en": "Price on request (AP boutiques)",
+     "fr": "Prix sur demande (boutiques AP)"
+    }
+   }
+  ]
+ }
+]
