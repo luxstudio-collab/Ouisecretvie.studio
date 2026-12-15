@@ -1,0 +1,384 @@
+[
+ {
+  "slug": "beren-saat-murdum-kadife-galata",
+  "date": "2026-12-15",
+  "title": {
+   "tr": "Galata'da Yılbaşı Gecesi: Dantelli Kadife Bluz, Mürdüm Drapeli Etek ve Bordo Stiletto",
+   "en": "New Year's Night in Galata: Lace Velvet Top, Plum Draped Skirt and Burgundy Stilettos",
+   "fr": "Soirée du Nouvel An à Galata : top en velours à dentelle, jupe drapée prune et escarpins bordeaux"
+  },
+  "subtitle": {
+   "tr": "Beren Saat",
+   "en": "Beren Saat",
+   "fr": "Beren Saat"
+  },
+  "gender": "kadin",
+  "formula": {
+   "tr": "Dantel detaylı siyah kadife askılı bluzu büzgülü mürdüm midi etekle giy, bordo deri stilettoya bas, siyah Givenchy Voyou'yu eline al; pembe altın AP ile Beren Saat'in siyah ve koyu mor yılbaşı formülünü kur. Galata Kulesi'nin altında ışıklı bir kış gecesi.",
+   "en": "Wear the lace-trimmed black velvet camisole with the ruched plum midi skirt, step into burgundy leather stilettos and hold the black Givenchy Voyou; build Beren Saat's black and deep plum holiday formula with a rose gold AP. A lit-up winter night beneath Galata Tower.",
+   "fr": "Portez le caraco en velours noir bordé de dentelle avec la jupe midi prune froncée, chaussez des escarpins en cuir bordeaux et prenez la Voyou noire de Givenchy ; composez la formule des fêtes noir et prune de Beren Saat avec une AP en or rose. Une nuit d'hiver illuminée au pied de la tour de Galata."
+  },
+  "image": "/looks/beren-saat-murdum-kadife-galata.jpg",
+  "tags": [
+   "designer-picks"
+  ],
+  "place": {
+   "label": {
+    "tr": "Galata Kulesi · İstanbul",
+    "en": "Galata Tower · Istanbul",
+    "fr": "Tour de Galata · Istanbul"
+   },
+   "url": "https://www.google.com/maps/search/?api=1&query=Galata%20Kulesi%20%C4%B0stanbul",
+   "credit": "Cappo80, Wikimedia Commons, Public domain",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3ATorre_di_Galata_di_notte.JPG"
+  },
+  "items": [
+   {
+    "category": {
+     "tr": "Drapeli etek (kahraman)",
+     "en": "Draped skirt (hero)",
+     "fr": "Jupe drapée (pièce maîtresse)"
+    },
+    "brand": "Arzu Kaprol",
+    "name": {
+     "tr": "Mürdüm drapeli ve büzgü detaylı midi etek",
+     "en": "Plum draped and ruched midi skirt",
+     "fr": "Jupe midi prune drapée et froncée"
+    },
+    "price": 17500,
+    "image": "https://cdn.shopify.com/s/files/1/0342/2348/9163/files/efnan1.jpg?v=1792577828",
+    "url": "https://www.arzukaprol.com/products/murdum-drapeli-ve-buzgu-detayli-midi-etek"
+   },
+   {
+    "category": {
+     "tr": "Kadife bluz",
+     "en": "Velvet top",
+     "fr": "Top en velours"
+    },
+    "brand": "Arzu Kaprol",
+    "name": {
+     "tr": "Dantel detaylı siyah kadife bluz",
+     "en": "Lace-trimmed black velvet top",
+     "fr": "Top en velours noir à dentelle"
+    },
+    "price": 12500,
+    "image": "https://cdn.shopify.com/s/files/1/0342/2348/9163/files/b3_1.jpg?v=1791622723",
+    "url": "https://www.arzukaprol.com/products/dantel-detayli-siyah-kadife-bluz"
+   },
+   {
+    "category": {
+     "tr": "Stiletto",
+     "en": "Stilettos",
+     "fr": "Escarpins"
+    },
+    "brand": "Derimod",
+    "name": {
+     "tr": "Bordo topuklu deri stiletto",
+     "en": "Burgundy leather stilettos",
+     "fr": "Escarpins en cuir bordeaux"
+    },
+    "price": 7999,
+    "image": "https://cdn.shopify.com/s/files/1/0742/8105/8617/files/9943fce766cadaee3bf98dcb501d1fb3_0f0d40c1-9f2a-4fa6-93be-fd8a017c99f9.jpg?v=1794392249",
+    "url": "https://www.derimod.com.tr/products/kadin-bordo-topuklu-deri-stiletto-af100004dv-5637145431",
+    "note": {
+     "tr": "İndirimde: 9.999 → 7.999 TL (15.12)",
+     "en": "On sale: 9,999 → 7,999 TL (15 Dec)",
+     "fr": "En promo : 9 999 → 7 999 TL (15 déc.)"
+    }
+   },
+   {
+    "category": {
+     "tr": "Pochette",
+     "en": "Pochette",
+     "fr": "Pochette"
+    },
+    "brand": "Givenchy (SSENSE)",
+    "name": {
+     "tr": "Black Voyou Pochette Bag",
+     "en": "Black Voyou Pochette Bag",
+     "fr": "Pochette Voyou noire"
+    },
+    "price": 1200,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/262278F048011_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/givenchy/black-voyou-pochette-bag/19717961",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "Saat",
+     "en": "Watch",
+     "fr": "Montre"
+    },
+    "brand": "Audemars Piguet",
+    "name": {
+     "tr": "Royal Oak Selfwinding 34 mm, 18 ayar pembe altın (77450OR)",
+     "en": "Royal Oak Selfwinding 34 mm, 18k rose gold (77450OR)",
+     "fr": "Royal Oak Selfwinding 34 mm, or rose 18 carats (77450OR)"
+    },
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/77450OR.OO.1361OR.01.html",
+    "note": {
+     "tr": "Fiyat talep üzerine (AP butikleri)",
+     "en": "Price on request (AP boutiques)",
+     "fr": "Prix sur demande (boutiques AP)"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "sofia-richie-gri-tafta-lafayette",
+  "date": "2026-12-15",
+  "title": {
+   "tr": "Galeries Lafayette'te Noel Alışverişi: Gri Tafta Etek, Taşlı Ekru Kazak ve Gümüş Romy",
+   "en": "Christmas Shopping at Galeries Lafayette: Grey Taffeta Skirt, Embellished Ecru Sweater and Silver Romy",
+   "fr": "Shopping de Noël aux Galeries Lafayette : jupe en taffetas gris, pull écru à strass et Romy argentés"
+  },
+  "subtitle": {
+   "tr": "Sofia Richie Grainge",
+   "en": "Sofia Richie Grainge",
+   "fr": "Sofia Richie Grainge"
+  },
+  "gender": "kadin",
+  "formula": {
+   "tr": "Kadife şeritli gri tafta eteği strass taşlı ekru peluş kazakla yumuşat, gümüş Jimmy Choo Romy'ye bas, taşlı gümüş mini kutu çantayı zincirinden as; çelik AP ile Sofia Richie Grainge'in gümüş, gri ve krem sessiz lüks formülünü kur. Paris'te Galeries Lafayette kubbesinin altında Noel alışverişi.",
+   "en": "Soften the velvet-striped grey taffeta skirt with an embellished ecru plush sweater, step into silver Jimmy Choo Romys and hang the crystal silver mini box bag from its chain; build Sofia Richie Grainge's silver, grey and cream quiet luxury formula with a steel AP. Christmas shopping beneath the Galeries Lafayette dome in Paris.",
+   "fr": "Adoucissez la jupe en taffetas gris à bande de velours avec un pull écru duveteux à strass, chaussez des Romy argentés de Jimmy Choo et portez le mini sac boîte argenté à strass par sa chaîne ; composez la formule quiet luxury argent, gris et crème de Sofia Richie Grainge avec une AP en acier. Shopping de Noël sous la coupole des Galeries Lafayette à Paris."
+  },
+  "image": "/looks/sofia-richie-gri-tafta-lafayette.jpg",
+  "tags": [
+   "affordable-finds"
+  ],
+  "place": {
+   "label": {
+    "tr": "Galeries Lafayette · Paris",
+    "en": "Galeries Lafayette · Paris",
+    "fr": "Galeries Lafayette · Paris"
+   },
+   "url": "https://www.google.com/maps/search/?api=1&query=Galeries%20Lafayette%20Haussmann",
+   "credit": "Benh Lieu Song, Wikimedia Commons, CC BY-SA 3.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3AGalerie_Lafayette_Haussmann_Dome.jpg"
+  },
+  "items": [
+   {
+    "category": {
+     "tr": "Tafta etek (kahraman)",
+     "en": "Taffeta skirt (hero)",
+     "fr": "Jupe en taffetas (pièce maîtresse)"
+    },
+    "brand": "Arzu Kaprol",
+    "name": {
+     "tr": "Kadife garnili gri tafta etek",
+     "en": "Velvet-trimmed grey taffeta skirt",
+     "fr": "Jupe en taffetas gris bordée de velours"
+    },
+    "price": 17500,
+    "image": "https://cdn.shopify.com/s/files/1/0342/2348/9163/files/GriTaffetaveSiyahKadifeEtek.png?v=1791296518",
+    "url": "https://www.arzukaprol.com/products/kadife-garnili-tafta-etek"
+   },
+   {
+    "category": {
+     "tr": "Taşlı kazak",
+     "en": "Embellished sweater",
+     "fr": "Pull à strass"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Ekru strass taşlı peluş kazak",
+     "en": "Ecru crystal-embellished plush sweater",
+     "fr": "Pull duveteux écru à strass"
+    },
+    "price": 3199.2,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260050275018_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/ekru-strass-tasli-pelus-kazak",
+    "note": {
+     "tr": "Bazı bedenler tükendi (15.12)",
+     "en": "Some sizes sold out (15 Dec)",
+     "fr": "Certaines tailles épuisées (15 déc.)"
+    }
+   },
+   {
+    "category": {
+     "tr": "Stiletto",
+     "en": "Pumps",
+     "fr": "Escarpins"
+    },
+    "brand": "Jimmy Choo (SSENSE)",
+    "name": {
+     "tr": "Silver Romy 85 Heels",
+     "en": "Silver Romy 85 Heels",
+     "fr": "Escarpins Romy 85 argentés"
+    },
+    "price": 825,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/261528F122032_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/jimmy-choo/silver-romy-85-heels/18717081",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "Abiye çanta",
+     "en": "Evening bag",
+     "fr": "Sac du soir"
+    },
+    "brand": "Derimod",
+    "name": {
+     "tr": "Gümüş uzun zincir askılı taşlı mini kutu abiye çantası",
+     "en": "Silver crystal mini box evening bag, long chain",
+     "fr": "Mini sac du soir boîte argenté à strass, longue chaîne"
+    },
+    "price": 3499,
+    "image": "https://cdn.shopify.com/s/files/1/0742/8105/8617/files/26c64eddd1a4122404df31add1ca78d0.jpg?v=1786464593",
+    "url": "https://www.derimod.com.tr/products/kadin-gumus-uzun-zincir-askili-tasli-mini-kutu-abiye-cantasi-ab24000560-5637145591"
+   },
+   {
+    "category": {
+     "tr": "Saat",
+     "en": "Watch",
+     "fr": "Montre"
+    },
+    "brand": "Audemars Piguet",
+    "name": {
+     "tr": "Royal Oak Selfwinding 34 mm, paslanmaz çelik, beyaz kadran (77450ST)",
+     "en": "Royal Oak Selfwinding 34 mm, stainless steel, white dial (77450ST)",
+     "fr": "Royal Oak Selfwinding 34 mm, acier, cadran blanc (77450ST)"
+    },
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/77450ST.OO.1361ST.02.html",
+    "note": {
+     "tr": "Fiyat talep üzerine (AP butikleri)",
+     "en": "Price on request (AP boutiques)",
+     "fr": "Prix sur demande (boutiques AP)"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "erkek-taba-suet-ceket-prag",
+  "date": "2026-12-15",
+  "title": {
+   "tr": "Erkek: Prag'da Noel Pazarı, Taba Süet Ceket, Gri Triko ve Siyah",
+   "en": "Men: Prague Christmas Market, Tan Suede Jacket, Grey Knit and Black",
+   "fr": "Homme : marché de Noël de Prague, veste en daim tabac, maille grise et noir"
+  },
+  "subtitle": {
+   "tr": "Süet sezonu",
+   "en": "Men · Suede season",
+   "fr": "Homme · Saison du daim"
+  },
+  "gender": "erkek",
+  "formula": {
+   "tr": "Fermuarlı taba süet deri ceketi gri melanj trikonun üstüne giy, siyah pantolonla sadeleştir, bağcıklı kalın tabanlı siyah deri botla bitir; çelik AP Royal Oak ile taba-gri-siyah formülünü kur. Prag'da Eski Şehir Meydanı'nın Noel pazarında sıcak şarap molası.",
+   "en": "Wear the zip-up tan suede leather jacket over a grey melange knit, keep it clean with black trousers and finish with lace-up chunky black leather boots; build a tan-grey-black formula with a steel AP Royal Oak. A mulled wine break at the Old Town Square Christmas market in Prague.",
+   "fr": "Portez la veste zippée en daim tabac sur une maille gris chiné, restez sobre avec un pantalon noir et terminez par des bottines lacées en cuir noir à semelle épaisse ; composez une formule tabac-gris-noir avec une AP Royal Oak en acier. Une pause vin chaud au marché de Noël de la place de la Vieille-Ville à Prague."
+  },
+  "image": "/looks/erkek-taba-suet-ceket-prag.jpg",
+  "tags": [
+   "everyday-luxury"
+  ],
+  "place": {
+   "label": {
+    "tr": "Eski Şehir Meydanı · Prag",
+    "en": "Old Town Square · Prague",
+    "fr": "Place de la Vieille-Ville · Prague"
+   },
+   "url": "https://www.google.com/maps/search/?api=1&query=Old%20Town%20Square%20Prague",
+   "credit": "Hynek Moravec, Wikimedia Commons, CC BY-SA 3.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3APrague_christmas_market_9949a.jpg"
+  },
+  "items": [
+   {
+    "category": {
+     "tr": "Süet ceket (kahraman)",
+     "en": "Suede jacket (hero)",
+     "fr": "Veste en daim (pièce maîtresse)"
+    },
+    "brand": "Derimod",
+    "name": {
+     "tr": "Ronaldo taba fermuarlı süet deri ceket",
+     "en": "Ronaldo tan zip suede leather jacket",
+     "fr": "Veste zippée Ronaldo en daim tabac"
+    },
+    "price": 25999,
+    "image": "https://cdn.shopify.com/s/files/1/0742/8105/8617/files/297e603386b112ece331dea022700173_0e5deb39-e2e2-4322-96a9-ddbb97615b56.jpg?v=1790002579",
+    "url": "https://www.derimod.com.tr/products/ronaldo-erkek-taba-fermuarli-suet-deri-ceket-26wgd661410-5637145337",
+    "note": {
+     "tr": "Bazı bedenler tükendi (15.12)",
+     "en": "Some sizes sold out (15 Dec)",
+     "fr": "Certaines tailles épuisées (15 déc.)"
+    }
+   },
+   {
+    "category": {
+     "tr": "Triko",
+     "en": "Knit",
+     "fr": "Maille"
+    },
+    "brand": "Bluemint",
+    "name": {
+     "tr": "Mauro gri melanj triko",
+     "en": "Mauro grey melange knit",
+     "fr": "Maille Mauro gris chiné"
+    },
+    "price": 8600,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/BM62020703MW-105-1.jpg?v=1794838552",
+    "url": "https://www.bluemint.com/products/mauro-grey-melange-triko"
+   },
+   {
+    "category": {
+     "tr": "Pantolon",
+     "en": "Trousers",
+     "fr": "Pantalon"
+    },
+    "brand": "Bluemint",
+    "name": {
+     "tr": "Calix siyah pantolon",
+     "en": "Calix black trousers",
+     "fr": "Pantalon Calix noir"
+    },
+    "price": 7200,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/BM620091024MW-111-1.jpg?v=1794838490",
+    "url": "https://www.bluemint.com/products/calix-black-pantolon"
+   },
+   {
+    "category": {
+     "tr": "Bot",
+     "en": "Boots",
+     "fr": "Bottines"
+    },
+    "brand": "Derimod",
+    "name": {
+     "tr": "Siyah bağcıklı kalın tabanlı deri bot",
+     "en": "Black lace-up chunky leather boots",
+     "fr": "Bottines lacées noires à semelle épaisse"
+    },
+    "price": 4799,
+    "image": "https://cdn.shopify.com/s/files/1/0742/8105/8617/files/8a4e522904821d9f63caf6bfdde43cf5_28c15322-d5fc-4396-a77f-9b16c03aa9c2.jpg?v=1796814921",
+    "url": "https://www.derimod.com.tr/products/erkek-siyah-bagcikli-kalin-tabanli-deri-bot-wm790013df-5637145339",
+    "note": {
+     "tr": "İndirimde: 5.999 → 4.799 TL (15.12)",
+     "en": "On sale: 5,999 → 4,799 TL (15 Dec)",
+     "fr": "En promo : 5 999 → 4 799 TL (15 déc.)"
+    }
+   },
+   {
+    "category": {
+     "tr": "Saat",
+     "en": "Watch",
+     "fr": "Montre"
+    },
+    "brand": "Audemars Piguet",
+    "name": {
+     "tr": "Royal Oak Selfwinding 41 mm, paslanmaz çelik, gri kadran (15510ST)",
+     "en": "Royal Oak Selfwinding 41 mm, stainless steel, grey dial (15510ST)",
+     "fr": "Royal Oak Selfwinding 41 mm, acier, cadran gris (15510ST)"
+    },
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/15510ST.OO.1320ST.10.html",
+    "note": {
+     "tr": "Fiyat talep üzerine (AP butikleri)",
+     "en": "Price on request (AP boutiques)",
+     "fr": "Prix sur demande (boutiques AP)"
+    }
+   }
+  ]
+ }
+]
