@@ -3675,10 +3675,10 @@
  {
   "slug": "beren-saat-murdum-kadife-galata",
   "date": "2026-12-15",
-  "title": "Galata'da Yılbaşı Gecesi: Dantelli Kadife Bluz, Mürdüm Drapeli Etek ve Bordo Stiletto",
+  "title": "Galata'da Yılbaşı Gecesi: Kum Saati Blazer, Dantel Büstiyer ve Deri Pantolon",
   "subtitle": "Beren Saat",
   "gender": "kadin",
-  "formula": "Dantel detaylı siyah kadife askılı bluzu büzgülü mürdüm midi etekle giy, bordo deri stilettoya bas, siyah Givenchy Voyou'yu eline al; pembe altın AP ile Beren Saat'in siyah ve koyu mor yılbaşı formülünü kur. Galata Kulesi'nin altında ışıklı bir kış gecesi.",
+  "formula": "Belden oturan siyah kum saati blazeri dantel büstiyerin yanında taşı, parlak siyah deri görünümlü pantolonla boyu uzat, 10 cm stilettoyla keskinleştir, zincirli mini çantayı koluna al, gümüş damla küpe ve çelik AP Royal Oak ile ışığı topla; tamamen siyah, dokuyla konuşan bir yılbaşı gecesi, Beren Saat'in sade gece zarafeti. Galata Kulesi'nin altında.",
   "image": "/looks/beren-saat-murdum-kadife-galata.jpg",
   "tags": [
    "designer-picks"
@@ -3691,45 +3691,60 @@
   },
   "items": [
    {
-    "category": "Drapeli etek (kahraman)",
-    "brand": "Arzu Kaprol",
-    "name": "Mürdüm drapeli ve büzgü detaylı midi etek",
-    "price": 17500,
-    "image": "https://cdn.shopify.com/s/files/1/0342/2348/9163/files/efnan1.jpg?v=1792577828",
-    "url": "https://www.arzukaprol.com/products/murdum-drapeli-ve-buzgu-detayli-midi-etek"
+    "category": "Kum saati blazer (kahraman)",
+    "brand": "Ceren Ocak",
+    "name": "Contour Blazer, siyah; belden oturan, pensli kum saati kesim",
+    "price": 35000,
+    "image": "https://cdn.shopify.com/s/files/1/0734/5537/0469/files/siyah_ceket_look10.jpg?v=1787943832",
+    "url": "https://cerenocak.com/products/contour-blazer"
    },
    {
-    "category": "Kadife bluz",
-    "brand": "Arzu Kaprol",
-    "name": "Dantel detaylı siyah kadife bluz",
-    "price": 12500,
-    "image": "https://cdn.shopify.com/s/files/1/0342/2348/9163/files/b3_1.jpg?v=1791622723",
-    "url": "https://www.arzukaprol.com/products/dantel-detayli-siyah-kadife-bluz"
+    "category": "Dantel büstiyer",
+    "brand": "Ceren Ocak",
+    "name": "Lace Bustier Top, siyah dantel kaplı balenli korse, saten kenar",
+    "price": 24270,
+    "image": "https://cdn.shopify.com/s/files/1/0734/5537/0469/files/19.jpg?v=1752325262",
+    "url": "https://cerenocak.com/products/lace-bustier-top"
+   },
+   {
+    "category": "Deri görünümlü pantolon",
+    "brand": "Ceren Ocak",
+    "name": "Faux Leather Pants, parlak siyah vegan deri, düz paça",
+    "price": 18170,
+    "image": "https://cdn.shopify.com/s/files/1/0734/5537/0469/files/Faux-Leather-Pants.jpg?v=1752325242",
+    "url": "https://cerenocak.com/products/faux-leather-pants"
    },
    {
     "category": "Stiletto",
     "brand": "Derimod",
-    "name": "Bordo topuklu deri stiletto",
-    "price": 7999,
-    "image": "https://cdn.shopify.com/s/files/1/0742/8105/8617/files/9943fce766cadaee3bf98dcb501d1fb3_0f0d40c1-9f2a-4fa6-93be-fd8a017c99f9.jpg?v=1794392249",
-    "url": "https://www.derimod.com.tr/products/kadin-bordo-topuklu-deri-stiletto-af100004dv-5637145431",
-    "note": "İndirimde: 9.999 → 7.999 TL (15.12)"
+    "name": "Kadın siyah zımbalı yüksek ince topuklu deri stiletto, 10 cm, sivri, topukta taş süsleme",
+    "price": 9499,
+    "image": "https://cdn.shopify.com/s/files/1/0742/8105/8617/files/6a45742b94be27c638b1b9c2e01421cd_8bed1ee9-90a6-40fd-8ba8-2a946d9ef22b.jpg?v=1794391951",
+    "url": "https://www.derimod.com.tr/products/kadin-siyah-zimbali-yuksek-ince-topuklu-deri-stiletto-af530020dv-5637145339"
    },
    {
-    "category": "Pochette",
-    "brand": "Givenchy (SSENSE)",
-    "name": "Black Voyou Pochette Bag",
-    "price": 1200,
-    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/262278F048011_1/x.jpg",
-    "url": "https://www.ssense.com/en-us/women/product/givenchy/black-voyou-pochette-bag/19717961",
-    "currency": "USD"
+    "category": "Zincirli mini çanta",
+    "brand": "Arzu Kaprol",
+    "name": "Zincir detaylı mini siyah çanta, kapitone, zarf form",
+    "price": 14500,
+    "image": "https://cdn.shopify.com/s/files/1/0342/2348/9163/files/1_3e6cbb9b-6528-4575-b684-d8b2fbf9f46b.jpg?v=1704812331",
+    "url": "https://www.arzukaprol.com/products/telefon-cantasi-urununun-kopyasi"
+   },
+   {
+    "category": "Damla küpe",
+    "brand": "Ipekyol",
+    "name": "Gümüş dokulu damla küpe",
+    "price": 799.2,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/2000/-/ipekyol/products/FW2627/Stillife/IW6260068101122.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/gumus-kupe-24760",
+    "note": "999 → 799,20 TL (%20) · 19.12 itibarıyla"
    },
    {
     "category": "Saat",
     "brand": "Audemars Piguet",
-    "name": "Royal Oak Selfwinding 34 mm, 18 ayar pembe altın (77450OR)",
+    "name": "Royal Oak Selfwinding 34 mm, paslanmaz çelik, beyaz kadran (77450ST)",
     "price": 0,
-    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/77450OR.OO.1361OR.01.html",
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/77450ST.OO.1361ST.02.html",
     "note": "Fiyat talep üzerine (AP butikleri)"
    }
   ]
