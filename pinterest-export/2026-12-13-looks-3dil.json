@@ -125,9 +125,9 @@
   "slug": "kirmizi-triko-elbise-viyana",
   "date": "2026-12-13",
   "title": {
-   "tr": "Viyana Noel Pazarı: Kırmızı Bağlamalı Triko, Siyah Dantelli Pileli Etek ve Çorap Bot",
-   "en": "Vienna Christmas Market: Red Tied-Wrap Sweater, Black Lace Pleated Skirt and Sock Boots",
-   "fr": "Marché de Noël de Vienne : pull rouge à écharpe nouée, jupe plissée noire en dentelle et bottines chaussettes"
+   "tr": "Viyana Noel Pazarı: Hacimli Kırmızı Jakarlı Etek, Heykelsi Siyah Ceket ve Çorap Bot",
+   "en": "Vienna Christmas Market: Voluminous Red Jacquard Skirt, Sculptural Black Jacket and Sock Boots",
+   "fr": "Marché de Noël de Vienne : jupe volumineuse en jacquard rouge, veste noire sculpturale et bottines chaussettes"
   },
   "subtitle": {
    "tr": "Yılbaşı kırmızısı",
@@ -136,13 +136,13 @@
   },
   "gender": "kadin",
   "formula": {
-   "tr": "Omuzlarından bağlamalı kırmızı trikoyu siyah dantelli pileli midi eteğin üstüne bırak, 10 cm ince topuklu sivri siyah deri çorap bota bas, kürk saplı siyah mini clutch'ı eline al; pembe altın AP ile yılbaşı kırmızısını siyahla sadeleştir. Viyana'da Rathausplatz Noel pazarında ışıklı bir akşam.",
-   "en": "Wear the red sweater with its tied shoulder wrap loose over a black lace-mix pleated midi skirt, step into pointed black leather sock boots with a 10 cm stiletto heel and hold the black mini clutch with a fur handle; keep holiday red clean with black and a rose gold AP. A lit-up evening at the Rathausplatz Christmas market in Vienna.",
-   "fr": "Portez le pull rouge à écharpe nouée sur les épaules par-dessus une jupe midi plissée noire à dentelle, chaussez des bottines chaussettes pointues en cuir noir à talon aiguille de 10 cm et prenez la mini pochette noire à anse en fourrure ; épurez le rouge des fêtes avec du noir et une AP en or rose. Une soirée illuminée au marché de Noël de la Rathausplatz à Vienne."
+   "tr": "Arzu Kaprol'ün uzun, hacimli kırmızı jakarlı eteğini Ceren Ocak'ın şal yakası dökümlü siyah terzi ceketiyle keskinleştir, 10 cm ince topuklu sivri siyah çorap bota bas, kürk saplı siyah mini clutch'ı eline al; sarı altın AP Royal Oak Mini ile kırmızı ve siyahın en dramatik yılbaşı hâlini kur. Viyana'da Rathausplatz Noel pazarında ışıklı bir akşam.",
+   "en": "Sharpen Arzu Kaprol's long, voluminous red jacquard skirt with Ceren Ocak's black tailored jacket and its draped shawl collar, step into pointed black sock boots with a 10 cm stiletto heel and hold the black mini clutch with a fur handle; build the most dramatic red-and-black holiday look with a yellow gold AP Royal Oak Mini. A lit-up evening at the Rathausplatz Christmas market in Vienna.",
+   "fr": "Affûtez la longue jupe ample en jacquard rouge d'Arzu Kaprol avec la veste tailleur noire à col châle drapé de Ceren Ocak, chaussez des bottines chaussettes pointues noires à talon aiguille de 10 cm et prenez la mini pochette noire à anse en fourrure ; composez la version la plus dramatique du rouge et noir des fêtes avec une AP Royal Oak Mini en or jaune. Une soirée illuminée au marché de Noël de la Rathausplatz à Vienne."
   },
   "image": "/looks/kirmizi-triko-elbise-viyana.jpg",
   "tags": [
-   "affordable-finds"
+   "everyday-luxury"
   ],
   "place": {
    "label": {
@@ -157,35 +157,35 @@
   "items": [
    {
     "category": {
-     "tr": "Triko (kahraman)",
-     "en": "Sweater (hero)",
-     "fr": "Pull (pièce maîtresse)"
+     "tr": "Şal yakalı ceket",
+     "en": "Shawl jacket",
+     "fr": "Veste à col châle"
     },
-    "brand": "Ipekyol",
+    "brand": "Ceren Ocak",
     "name": {
-     "tr": "Kırmızı yakası bağlamalı triko",
-     "en": "Red knit sweater with tied shoulder wrap",
-     "fr": "Pull rouge à écharpe nouée sur les épaules"
+     "tr": "Siyah heykelsi şal yakalı terzi ceket",
+     "en": "Black sculptural tailored shawl jacket",
+     "fr": "Veste tailleur sculpturale noire à col châle"
     },
-    "price": 2999,
-    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260050115034_10.jpg",
-    "url": "https://www.ipekyol.com.tr/urun/kirmizi-yakasi-baglamali-triko"
+    "price": 45000,
+    "image": "https://cdn.shopify.com/s/files/1/0734/5537/0469/files/siyah_blazer_look2.jpg?v=1787943832",
+    "url": "https://cerenocak.com/products/tailored-shawl-jacket"
    },
    {
     "category": {
-     "tr": "Pileli etek",
-     "en": "Pleated skirt",
-     "fr": "Jupe plissée"
+     "tr": "İmza etek (kahraman)",
+     "en": "Signature skirt (hero)",
+     "fr": "Jupe signature (pièce maîtresse)"
     },
-    "brand": "Ipekyol",
+    "brand": "Arzu Kaprol",
     "name": {
-     "tr": "Siyah dantel mix pileli midi etek",
-     "en": "Black lace-mix pleated midi skirt",
-     "fr": "Jupe midi plissée noire à dentelle"
+     "tr": "Jakarlı uzun kırmızı etek",
+     "en": "Long red jacquard skirt",
+     "fr": "Longue jupe rouge en jacquard"
     },
-    "price": 2399.7,
-    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/SS26/Koleksiyon/IS1260004238001_10.jpg",
-    "url": "https://www.ipekyol.com.tr/urun/siyah-dantel-mix-pileli-etek"
+    "price": 34500,
+    "image": "https://cdn.shopify.com/s/files/1/0342/2348/9163/files/X3A9122copy_1.jpg?v=1796132193",
+    "url": "https://www.arzukaprol.com/products/kirmizi-etek"
    },
    {
     "category": {
@@ -229,12 +229,12 @@
     },
     "brand": "Audemars Piguet",
     "name": {
-     "tr": "Royal Oak Selfwinding 34 mm, 18 ayar pembe altın (77450OR)",
-     "en": "Royal Oak Selfwinding 34 mm, 18k rose gold (77450OR)",
-     "fr": "Royal Oak Selfwinding 34 mm, or rose 18 carats (77450OR)"
+     "tr": "Royal Oak Mini Frosted Gold 23 mm, sarı altın (67630BA)",
+     "en": "Royal Oak Mini Frosted Gold 23 mm, yellow gold (67630BA)",
+     "fr": "Royal Oak Mini Frosted Gold 23 mm, or jaune (67630BA)"
     },
     "price": 0,
-    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/77450OR.OO.1361OR.01.html",
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/67630BA.OO.1312BA.03-B.html",
     "note": {
      "tr": "Fiyat talep üzerine (AP butikleri)",
      "en": "Price on request (AP boutiques)",
