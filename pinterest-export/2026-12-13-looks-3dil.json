@@ -136,9 +136,9 @@
   },
   "gender": "kadin",
   "formula": {
-   "tr": "Belden bağlamalı kırmızı triko elbiseyi tek parça bırak, kısa topuklu sivri siyah deri bota bas, kürk saplı siyah mini clutch'ı eline al; pembe altın AP ile yılbaşı kırmızısını siyahla sadeleştir. Viyana'da Rathausplatz Noel pazarında ışıklı bir akşam.",
-   "en": "Let the red tie-waist knit dress stand alone, step into pointed black leather kitten-heel boots and hold the black mini clutch with a fur handle; keep holiday red clean with black and a rose gold AP. A lit-up evening at the Rathausplatz Christmas market in Vienna.",
-   "fr": "Laissez la robe en maille rouge nouée à la taille parler seule, chaussez des bottines pointues en cuir noir à petit talon et prenez la mini pochette noire à anse en fourrure ; épurez le rouge des fêtes avec du noir et une AP en or rose. Une soirée illuminée au marché de Noël de la Rathausplatz à Vienne."
+   "tr": "Belden bağlamalı kırmızı triko elbiseyi tek parça bırak, 10 cm ince topuklu sivri siyah deri çorap bota bas, kürk saplı siyah mini clutch'ı eline al; pembe altın AP ile yılbaşı kırmızısını siyahla sadeleştir. Viyana'da Rathausplatz Noel pazarında ışıklı bir akşam.",
+   "en": "Let the red tie-waist knit dress stand alone, step into pointed black leather sock boots with a 10 cm stiletto heel and hold the black mini clutch with a fur handle; keep holiday red clean with black and a rose gold AP. A lit-up evening at the Rathausplatz Christmas market in Vienna.",
+   "fr": "Laissez la robe en maille rouge nouée à la taille parler seule, chaussez des bottines chaussettes pointues en cuir noir à talon aiguille de 10 cm et prenez la mini pochette noire à anse en fourrure ; épurez le rouge des fêtes avec du noir et une AP en or rose. Une soirée illuminée au marché de Noël de la Rathausplatz à Vienne."
   },
   "image": "/looks/kirmizi-triko-elbise-viyana.jpg",
   "tags": [
@@ -173,19 +173,19 @@
    },
    {
     "category": {
-     "tr": "Bot",
-     "en": "Ankle boots",
-     "fr": "Bottines"
+     "tr": "Çorap bot",
+     "en": "Sock boots",
+     "fr": "Bottines chaussettes"
     },
-    "brand": "aeyde (SSENSE)",
+    "brand": "Paris Texas (SSENSE)",
     "name": {
-     "tr": "Black Zoe Leather Ankle Boots",
-     "en": "Black Zoe Leather Ankle Boots",
-     "fr": "Bottines Zoe en cuir noir"
+     "tr": "Black Lidia Soft Nappa 105 Ankle Boots, 10 cm topuk",
+     "en": "Black Lidia Soft Nappa 105 Ankle Boots, 10 cm heel",
+     "fr": "Bottines Lidia 105 en nappa noir, talon 10 cm"
     },
-    "price": 625,
-    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/262454F113027_1/x.jpg",
-    "url": "https://www.ssense.com/en-us/women/product/aeyde/black-zoe-leather-ankle-boots/112180805",
+    "price": 688,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/262616F113001_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/paris-texas/black-lidia-soft-nappa-105-ankle-boots/19329041",
     "currency": "USD"
    },
    {
