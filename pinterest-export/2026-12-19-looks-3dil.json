@@ -14,9 +14,9 @@
   },
   "gender": "kadin",
   "formula": {
-   "tr": "Halter yakalı dokulu siyah triko elbiseyi tek başına bırak, 10 cm Gianvito Rossi Vamp stilettoya bas, siyah Alaïa Le Teckel'i omzuna as; sarı altın AP Royal Oak Mini ile Fahriye Evcen'in tek renk, sade ama göz alıcı akşam şıklığını kur. Viyana Devlet Operası'nın ışıkları altında bir cumartesi gecesi.",
-   "en": "Let the textured black halter-neck knit dress stand alone, step into 10 cm Gianvito Rossi Vamp pumps and sling the black Alaïa Le Teckel; build Fahriye Evcen's monochrome, simple yet striking evening chic with a yellow gold AP Royal Oak Mini. A Saturday night under the lights of the Vienna State Opera.",
-   "fr": "Laissez la robe dos-nu en maille texturée noire parler seule, chaussez les escarpins Vamp de Gianvito Rossi de 10 cm et portez le Le Teckel noir d'Alaïa ; composez le chic du soir monochrome, simple mais saisissant de Fahriye Evcen avec une AP Royal Oak Mini en or jaune. Un samedi soir sous les lumières de l'Opéra d'État de Vienne."
+   "tr": "Halter yakalı dokulu siyah triko elbiseyi tek başına bırak, 10 cm Gianvito Rossi Vamp stilettoya bas, siyah Alaïa Le Teckel'i omzuna as, göğsüne Jil Sander'ın altın çengelli iğne broşunu tak; sarı altın AP Royal Oak Mini ile Fahriye Evcen'in tek renk, sade ama göz alıcı akşam şıklığını kur. Viyana Devlet Operası'nın ışıkları altında bir cumartesi gecesi.",
+   "en": "Let the textured black halter-neck knit dress stand alone, step into 10 cm Gianvito Rossi Vamp pumps sling the black Alaïa Le Teckel and pin Jil Sander's gold safety-pin brooch to the chest; build Fahriye Evcen's monochrome, simple yet striking evening chic with a yellow gold AP Royal Oak Mini. A Saturday night under the lights of the Vienna State Opera.",
+   "fr": "Laissez la robe dos-nu en maille texturée noire parler seule, chaussez les escarpins Vamp de Gianvito Rossi de 10 cm portez le Le Teckel noir d'Alaïa et épinglez sur la poitrine la broche épingle à nourrice dorée de Jil Sander ; composez le chic du soir monochrome, simple mais saisissant de Fahriye Evcen avec une AP Royal Oak Mini en or jaune. Un samedi soir sous les lumières de l'Opéra d'État de Vienne."
   },
   "image": "/looks/fahriye-evcen-siyah-halter-elbise-viyana-opera.jpg",
   "tags": [
@@ -81,6 +81,23 @@
     "price": 2800,
     "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/271483F048002_1/x.jpg",
     "url": "https://www.ssense.com/en-us/women/product/alaia/black-le-teckel-small-bag/253367523",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "Broş",
+     "en": "Brooch",
+     "fr": "Broche"
+    },
+    "brand": "Jil Sander (SSENSE)",
+    "name": {
+     "tr": "964 Brooch, altın tonlu çengelli iğne, siyah küre",
+     "en": "964 Brooch, gold-tone safety pin with black sphere",
+     "fr": "Broche 964, épingle à nourrice dorée à sphère noire"
+    },
+    "price": 514,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/262249F021001_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/jil-sander/964-brooch/19338641",
     "currency": "USD"
    },
    {
