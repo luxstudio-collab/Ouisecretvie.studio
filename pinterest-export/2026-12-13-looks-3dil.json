@@ -125,9 +125,9 @@
   "slug": "kirmizi-triko-elbise-viyana",
   "date": "2026-12-13",
   "title": {
-   "tr": "Viyana Noel Pazarı: Belden Bağlamalı Kırmızı Triko Elbise, Siyah Bot ve Kürk Saplı Clutch",
-   "en": "Vienna Christmas Market: Red Tie-Waist Knit Dress, Black Boots and Fur-Handle Clutch",
-   "fr": "Marché de Noël de Vienne : robe en maille rouge nouée à la taille, bottines noires et pochette à anse fourrure"
+   "tr": "Viyana Noel Pazarı: Kırmızı Bağlamalı Triko, Siyah Dantelli Pileli Etek ve Çorap Bot",
+   "en": "Vienna Christmas Market: Red Tied-Wrap Sweater, Black Lace Pleated Skirt and Sock Boots",
+   "fr": "Marché de Noël de Vienne : pull rouge à écharpe nouée, jupe plissée noire en dentelle et bottines chaussettes"
   },
   "subtitle": {
    "tr": "Yılbaşı kırmızısı",
@@ -136,9 +136,9 @@
   },
   "gender": "kadin",
   "formula": {
-   "tr": "Belden bağlamalı kırmızı triko elbiseyi tek parça bırak, 10 cm ince topuklu sivri siyah deri çorap bota bas, kürk saplı siyah mini clutch'ı eline al; pembe altın AP ile yılbaşı kırmızısını siyahla sadeleştir. Viyana'da Rathausplatz Noel pazarında ışıklı bir akşam.",
-   "en": "Let the red tie-waist knit dress stand alone, step into pointed black leather sock boots with a 10 cm stiletto heel and hold the black mini clutch with a fur handle; keep holiday red clean with black and a rose gold AP. A lit-up evening at the Rathausplatz Christmas market in Vienna.",
-   "fr": "Laissez la robe en maille rouge nouée à la taille parler seule, chaussez des bottines chaussettes pointues en cuir noir à talon aiguille de 10 cm et prenez la mini pochette noire à anse en fourrure ; épurez le rouge des fêtes avec du noir et une AP en or rose. Une soirée illuminée au marché de Noël de la Rathausplatz à Vienne."
+   "tr": "Omuzlarından bağlamalı kırmızı trikoyu siyah dantelli pileli midi eteğin üstüne bırak, 10 cm ince topuklu sivri siyah deri çorap bota bas, kürk saplı siyah mini clutch'ı eline al; pembe altın AP ile yılbaşı kırmızısını siyahla sadeleştir. Viyana'da Rathausplatz Noel pazarında ışıklı bir akşam.",
+   "en": "Wear the red sweater with its tied shoulder wrap loose over a black lace-mix pleated midi skirt, step into pointed black leather sock boots with a 10 cm stiletto heel and hold the black mini clutch with a fur handle; keep holiday red clean with black and a rose gold AP. A lit-up evening at the Rathausplatz Christmas market in Vienna.",
+   "fr": "Portez le pull rouge à écharpe nouée sur les épaules par-dessus une jupe midi plissée noire à dentelle, chaussez des bottines chaussettes pointues en cuir noir à talon aiguille de 10 cm et prenez la mini pochette noire à anse en fourrure ; épurez le rouge des fêtes avec du noir et une AP en or rose. Une soirée illuminée au marché de Noël de la Rathausplatz à Vienne."
   },
   "image": "/looks/kirmizi-triko-elbise-viyana.jpg",
   "tags": [
@@ -157,19 +157,35 @@
   "items": [
    {
     "category": {
-     "tr": "Triko elbise (kahraman)",
-     "en": "Knit dress (hero)",
-     "fr": "Robe en maille (pièce maîtresse)"
+     "tr": "Triko (kahraman)",
+     "en": "Sweater (hero)",
+     "fr": "Pull (pièce maîtresse)"
     },
     "brand": "Ipekyol",
     "name": {
-     "tr": "Kırmızı belden bağlamalı triko elbise",
-     "en": "Red tie-waist knit dress",
-     "fr": "Robe en maille rouge nouée à la taille"
+     "tr": "Kırmızı yakası bağlamalı triko",
+     "en": "Red knit sweater with tied shoulder wrap",
+     "fr": "Pull rouge à écharpe nouée sur les épaules"
     },
-    "price": 2799.3,
-    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260002108034_10.jpg",
-    "url": "https://www.ipekyol.com.tr/urun/kirmizi-belden-baglamali-triko-elbise"
+    "price": 2999,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260050115034_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/kirmizi-yakasi-baglamali-triko"
+   },
+   {
+    "category": {
+     "tr": "Pileli etek",
+     "en": "Pleated skirt",
+     "fr": "Jupe plissée"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Siyah dantel mix pileli midi etek",
+     "en": "Black lace-mix pleated midi skirt",
+     "fr": "Jupe midi plissée noire à dentelle"
+    },
+    "price": 2399.7,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/SS26/Koleksiyon/IS1260004238001_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/siyah-dantel-mix-pileli-etek"
    },
    {
     "category": {
