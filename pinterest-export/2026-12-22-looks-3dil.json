@@ -1,0 +1,392 @@
+[
+ {
+  "slug": "beren-saat-camel-kurk-yaka-vendome",
+  "date": "2026-12-22",
+  "title": {
+   "tr": "Place Vendôme'da Yılbaşı Işıkları: Kürk Yakalı Camel Palto, Siyah Saten Gömlek ve Kış Beyazı",
+   "en": "Holiday Lights on Place Vendôme: Fur-Collar Camel Coat, Black Satin Shirt and Winter White",
+   "fr": "Lumières des fêtes place Vendôme : manteau camel à col fourrure, chemise en satin noir et blanc d'hiver"
+  },
+  "subtitle": {
+   "tr": "Beren Saat",
+   "en": "Beren Saat",
+   "fr": "Beren Saat"
+  },
+  "gender": "kadin",
+  "formula": {
+   "tr": "Fular yakalı siyah ipek saten gömleği deri şeritli beyaz pantolonun içine sok, üstüne Ceren Ocak'ın omzundan sarkan kürk yakalı camel kruvaze paltosunu al, 8,5 cm siyah Jimmy Choo Romy'ye bas, siyah St. Agni Origami'yi koluna as; sarı altın AP Royal Oak Mini ile Beren Saat'in camel-siyah-kış beyazı formülünü kur. Paris'te Place Vendôme'un yılbaşı ışıkları altında bir akşam.",
+   "en": "Tuck the black silk satin shirt with its scarf collar into white trousers with leather piping, add Ceren Ocak's double-breasted camel coat with its draped fur collar, step into 8.5 cm black Jimmy Choo Romy pumps and carry the black St. Agni Origami; build Beren Saat's camel, black and winter-white formula with a yellow gold AP Royal Oak Mini. An evening under the holiday lights of Place Vendôme in Paris.",
+   "fr": "Rentrez la chemise en satin de soie noir à col foulard dans un pantalon blanc à liseré de cuir, ajoutez le manteau croisé camel de Ceren Ocak à col fourrure drapé, chaussez les escarpins Romy de Jimmy Choo noirs de 8,5 cm et portez l'Origami noir de St. Agni ; composez la formule camel, noir et blanc d'hiver de Beren Saat avec une AP Royal Oak Mini en or jaune. Une soirée sous les lumières des fêtes de la place Vendôme à Paris."
+  },
+  "image": "/looks/beren-saat-camel-kurk-yaka-vendome.jpg",
+  "tags": [
+   "designer-picks"
+  ],
+  "place": {
+   "label": {
+    "tr": "Place Vendôme · Paris",
+    "en": "Place Vendôme · Paris",
+    "fr": "Place Vendôme · Paris"
+   },
+   "url": "https://www.google.com/maps/search/?api=1&query=Place%20Vend%C3%B4me%20Paris",
+   "credit": "Dudva, Wikimedia Commons, CC BY-SA 4.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3AColonne_Vend%C3%B4me_by_night.jpg"
+  },
+  "items": [
+   {
+    "category": {
+     "tr": "Kürk yakalı palto (kahraman)",
+     "en": "Fur-collar coat (hero)",
+     "fr": "Manteau à col fourrure (pièce maîtresse)"
+    },
+    "brand": "Ceren Ocak",
+    "name": {
+     "tr": "Camel kruvaze kürk yakalı palto",
+     "en": "Camel double-breasted fur-collar coat",
+     "fr": "Manteau croisé camel à col fourrure"
+    },
+    "price": 65000,
+    "image": "https://cdn.shopify.com/s/files/1/0734/5537/0469/files/fur_look19_874e9968-7030-4037-b779-1bc3c6aeb51a.png?v=1790085337",
+    "url": "https://cerenocak.com/products/statement-fur-coat"
+   },
+   {
+    "category": {
+     "tr": "Saten gömlek",
+     "en": "Satin shirt",
+     "fr": "Chemise en satin"
+    },
+    "brand": "Ceren Ocak",
+    "name": {
+     "tr": "Siyah fular yakalı ipek saten gömlek",
+     "en": "Black silk satin shirt with scarf collar",
+     "fr": "Chemise en satin de soie noir à col foulard"
+    },
+    "price": 25000,
+    "image": "https://cdn.shopify.com/s/files/1/0734/5537/0469/files/siyah_saten_gomlek_look_4_q.jpg?v=1787943832",
+    "url": "https://cerenocak.com/products/shawl-tie-shirt"
+   },
+   {
+    "category": {
+     "tr": "Beyaz pantolon",
+     "en": "White trousers",
+     "fr": "Pantalon blanc"
+    },
+    "brand": "Arzu Kaprol",
+    "name": {
+     "tr": "Deri şerit detaylı beyaz pantolon",
+     "en": "White trousers with leather piping",
+     "fr": "Pantalon blanc à liseré de cuir"
+    },
+    "price": 9500,
+    "image": "https://cdn.shopify.com/s/files/1/0342/2348/9163/products/ArzuKaprol_SS_23_94.jpg?v=1681824687",
+    "url": "https://www.arzukaprol.com/products/beyaz-pantolon",
+    "note": {
+     "tr": "34 ve 40 beden tükendi (22.12)",
+     "en": "Sizes 34 and 40 sold out (22 Dec)",
+     "fr": "Tailles 34 et 40 épuisées (22 déc.)"
+    }
+   },
+   {
+    "category": {
+     "tr": "Stiletto",
+     "en": "Pumps",
+     "fr": "Escarpins"
+    },
+    "brand": "Jimmy Choo (SSENSE)",
+    "name": {
+     "tr": "Black Romy 85 Heels, 8,5 cm topuk",
+     "en": "Black Romy 85 Heels, 8.5 cm heel",
+     "fr": "Escarpins Romy 85 noirs, talon 8,5 cm"
+    },
+    "price": 895,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/261528F122031_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/jimmy-choo/black-romy-85-heels/18717071",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "Omuz çantası",
+     "en": "Shoulder bag",
+     "fr": "Sac porté épaule"
+    },
+    "brand": "St. Agni (SSENSE)",
+    "name": {
+     "tr": "Black Petit Origami Bag",
+     "en": "Black Petit Origami Bag",
+     "fr": "Sac Petit Origami noir"
+    },
+    "price": 300,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/271193F048004_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/st-agni/black-petit-origami-bag/698600770",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "Saat",
+     "en": "Watch",
+     "fr": "Montre"
+    },
+    "brand": "Audemars Piguet",
+    "name": {
+     "tr": "Royal Oak Mini Frosted Gold 23 mm, sarı altın (67630BA)",
+     "en": "Royal Oak Mini Frosted Gold 23 mm, yellow gold (67630BA)",
+     "fr": "Royal Oak Mini Frosted Gold 23 mm, or jaune (67630BA)"
+    },
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/67630BA.OO.1312BA.03-B.html",
+    "note": {
+     "tr": "Fiyat talep üzerine (AP butikleri)",
+     "en": "Price on request (AP boutiques)",
+     "fr": "Prix sur demande (boutiques AP)"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "sporty-saks-bomber-uludag",
+  "date": "2026-12-22",
+  "title": {
+   "tr": "Uludağ'da Kayak Molası: Saks Mavi Bomber, Lacivert Jean ve XT-Whisper",
+   "en": "Ski Break on Uludağ: Cobalt Bomber, Navy Jeans and XT-Whisper",
+   "fr": "Pause ski sur l'Uludağ : bomber cobalt, jean marine et XT-Whisper"
+  },
+  "subtitle": {
+   "tr": "Sporty şık",
+   "en": "Sporty chic",
+   "fr": "Sport chic"
+  },
+  "gender": "kadin",
+  "formula": {
+   "tr": "Saks mavi teknik kumaş bomberi kontrast dikişli lacivert jeanle giy, beyaz-mavi Salomon XT-Whisper'a bas, siyah-bej file Lemaire Croissant'ı omzuna as; çelik AP ile saks-lacivert-beyaz sporty şık formülünü kur. Uludağ'da karlı yamaçlara bakan bir kayak molası.",
+   "en": "Wear the cobalt technical-fabric bomber with contrast-stitched navy jeans, step into white-and-blue Salomon XT-Whisper and sling Lemaire's black-and-beige felt Croissant; build a cobalt, navy and white sporty chic formula with a steel AP. A ski break overlooking the snowy slopes of Uludağ.",
+   "fr": "Portez le bomber cobalt en tissu technique avec un jean marine à surpiqûres contrastées, chaussez les Salomon XT-Whisper blanc et bleu et portez le Croissant en feutre noir et beige de Lemaire ; composez une formule sport chic cobalt, marine et blanc avec une AP en acier. Une pause ski face aux pentes enneigées de l'Uludağ."
+  },
+  "image": "/looks/sporty-saks-bomber-uludag.jpg",
+  "tags": [
+   "affordable-finds"
+  ],
+  "place": {
+   "label": {
+    "tr": "Uludağ · Bursa",
+    "en": "Uludağ · Bursa",
+    "fr": "Uludağ · Bursa"
+   },
+   "url": "https://www.google.com/maps/search/?api=1&query=Uluda%C4%9F%20Kayak%20Merkezi",
+   "credit": "Javanshir92, Wikimedia Commons, CC BY-SA 4.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3ASki_resort_Uludag.jpg"
+  },
+  "items": [
+   {
+    "category": {
+     "tr": "Bomber (kahraman)",
+     "en": "Bomber (hero)",
+     "fr": "Bomber (pièce maîtresse)"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Saks mavi teknik kumaş bomber mont",
+     "en": "Cobalt technical-fabric bomber jacket",
+     "fr": "Bomber cobalt en tissu technique"
+    },
+    "price": 4899.3,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260012384020_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/mavi-teknik-kumas-bomber-mont"
+   },
+   {
+    "category": {
+     "tr": "Jean",
+     "en": "Jeans",
+     "fr": "Jean"
+    },
+    "brand": "Ipekyol",
+    "name": {
+     "tr": "Lacivert kontrast dikişli jean",
+     "en": "Navy contrast-stitch jeans",
+     "fr": "Jean marine à surpiqûres contrastées"
+    },
+    "price": 2999,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260018016015_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/lacivert-kontrast-dikisli-jean-pantolon"
+   },
+   {
+    "category": {
+     "tr": "Sneaker",
+     "en": "Sneakers",
+     "fr": "Baskets"
+    },
+    "brand": "Salomon (SSENSE)",
+    "name": {
+     "tr": "Off-White & Blue XT-Whisper Sneakers",
+     "en": "Off-White & Blue XT-Whisper Sneakers",
+     "fr": "Baskets XT-Whisper blanc cassé et bleu"
+    },
+    "price": 122,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/261837F128101_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/salomon/off-white-and-blue-xt-whisper-sneakers/19775711",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "Omuz çantası",
+     "en": "Shoulder bag",
+     "fr": "Sac porté épaule"
+    },
+    "brand": "Lemaire (SSENSE)",
+    "name": {
+     "tr": "Black & Beige Croissant Filt Bag",
+     "en": "Black & Beige Croissant Filt Bag",
+     "fr": "Sac Croissant en feutre noir et beige"
+    },
+    "price": 670,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/261646F048001_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/lemaire/black-and-beige-croissant-filt-bag/18905871",
+    "currency": "USD"
+   },
+   {
+    "category": {
+     "tr": "Saat",
+     "en": "Watch",
+     "fr": "Montre"
+    },
+    "brand": "Audemars Piguet",
+    "name": {
+     "tr": "Royal Oak Selfwinding 34 mm, paslanmaz çelik, beyaz kadran (77450ST)",
+     "en": "Royal Oak Selfwinding 34 mm, stainless steel, white dial (77450ST)",
+     "fr": "Royal Oak Selfwinding 34 mm, acier, cadran blanc (77450ST)"
+    },
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/77450ST.OO.1361ST.02.html",
+    "note": {
+     "tr": "Fiyat talep üzerine (AP butikleri)",
+     "en": "Price on request (AP boutiques)",
+     "fr": "Prix sur demande (boutiques AP)"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "erkek-hardal-deri-ceket-krakow",
+  "date": "2026-12-22",
+  "title": {
+   "tr": "Erkek: Krakow'da Noel Pazarı, Hardal Vintage Deri Ceket, Ekru Triko ve Kahve",
+   "en": "Men: Christmas Market in Kraków, Mustard Vintage Leather Jacket, Ecru Knit and Brown",
+   "fr": "Homme : marché de Noël à Cracovie, veste en cuir vintage moutarde, maille écrue et marron"
+  },
+  "subtitle": {
+   "tr": "Noel pazarı",
+   "en": "Men · Christmas market",
+   "fr": "Homme · Marché de Noël"
+  },
+  "gender": "erkek",
+  "formula": {
+   "tr": "Vintage efektli hardal yağlı deri ceketi ekru yarım fermuarlı trikonun üstüne aç, kahve pantolonla sıcak tut, tokalı kahve deri loafer ile bitir; pembe altın AP Royal Oak ile hardal-ekru-kahve formülünü kur. Krakow'da Eski Şehir Meydanı'nın Noel pazarında bir akşam.",
+   "en": "Open the vintage-effect mustard waxed leather jacket over an ecru half-zip knit, keep it warm with brown trousers and finish with brown leather buckle loafers; build a mustard, ecru and brown formula with a rose gold AP Royal Oak. An evening at the Old Town Square Christmas market in Kraków.",
+   "fr": "Ouvrez la veste en cuir huilé moutarde effet vintage sur une maille demi-zippée écrue, gardez-la chaleureuse avec un pantalon marron et terminez avec des mocassins à boucle en cuir marron ; composez une formule moutarde, écru et marron avec une AP Royal Oak en or rose. Une soirée au marché de Noël de la place du Marché de Cracovie."
+  },
+  "image": "/looks/erkek-hardal-deri-ceket-krakow.jpg",
+  "tags": [
+   "everyday-luxury"
+  ],
+  "place": {
+   "label": {
+    "tr": "Eski Şehir Meydanı · Krakow",
+    "en": "Old Town Square · Kraków",
+    "fr": "Place du Marché · Cracovie"
+   },
+   "url": "https://www.google.com/maps/search/?api=1&query=Rynek%20G%C5%82%C3%B3wny%20Krak%C3%B3w",
+   "credit": "Silar, Wikimedia Commons, CC BY-SA 4.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3A02023_0379_Old_Town_Square_Christmas_Market_2023_in_Krak%C3%B3w.jpg"
+  },
+  "items": [
+   {
+    "category": {
+     "tr": "Vintage deri ceket (kahraman)",
+     "en": "Vintage leather jacket (hero)",
+     "fr": "Veste en cuir vintage (pièce maîtresse)"
+    },
+    "brand": "Derimod",
+    "name": {
+     "tr": "Windsor hardal vintage efektli yağlı deri ceket",
+     "en": "Windsor mustard vintage-effect waxed leather jacket",
+     "fr": "Veste Windsor en cuir huilé moutarde effet vintage"
+    },
+    "price": 34999,
+    "image": "https://cdn.shopify.com/s/files/1/0742/8105/8617/files/ee77577db9862795f381d6175d85b19b.jpg?v=1792616446",
+    "url": "https://www.derimod.com.tr/products/windsor-erkek-hardal-vintage-efektli-yagli-deri-ceket-26wgd6639w6-5637145460"
+   },
+   {
+    "category": {
+     "tr": "Fermuarlı triko",
+     "en": "Half-zip knit",
+     "fr": "Maille demi-zippée"
+    },
+    "brand": "Bluemint",
+    "name": {
+     "tr": "Riley ekru triko",
+     "en": "Riley ecru knit",
+     "fr": "Maille Riley écrue"
+    },
+    "price": 7900,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/BM62020711MW-722-1.jpg?v=1794838555",
+    "url": "https://www.bluemint.com/products/riley-ecru-triko"
+   },
+   {
+    "category": {
+     "tr": "Pantolon",
+     "en": "Trousers",
+     "fr": "Pantalon"
+    },
+    "brand": "Bluemint",
+    "name": {
+     "tr": "Lucien kahve pantolon",
+     "en": "Lucien brown trousers",
+     "fr": "Pantalon Lucien marron"
+    },
+    "price": 9800,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/BM620091028MW-221-1.jpg?v=1794838522",
+    "url": "https://www.bluemint.com/products/lucien-brown-pantolon"
+   },
+   {
+    "category": {
+     "tr": "Tokalı loafer",
+     "en": "Buckle loafers",
+     "fr": "Mocassins à boucle"
+    },
+    "brand": "Derimod",
+    "name": {
+     "tr": "Kahverengi tokalı deri casual loafer",
+     "en": "Brown leather buckle loafers",
+     "fr": "Mocassins à boucle en cuir marron"
+    },
+    "price": 8999,
+    "image": "https://cdn.shopify.com/s/files/1/0742/8105/8617/files/d98b7cd0fd13eae3ced718619b4f1c10.jpg?v=1786085367",
+    "url": "https://www.derimod.com.tr/products/erkek-kahverengi-tokali-deri-casual-loafer-wm680008dv-5637145360",
+    "note": {
+     "tr": "İndirimde: 9.999 → 8.999 TL (22.12)",
+     "en": "On sale: 9,999 → 8,999 TL (22 Dec)",
+     "fr": "En promo : 9 999 → 8 999 TL (22 déc.)"
+    }
+   },
+   {
+    "category": {
+     "tr": "Saat",
+     "en": "Watch",
+     "fr": "Montre"
+    },
+    "brand": "Audemars Piguet",
+    "name": {
+     "tr": "Royal Oak Selfwinding 34 mm, 18 ayar pembe altın (77450OR)",
+     "en": "Royal Oak Selfwinding 34 mm, 18k rose gold (77450OR)",
+     "fr": "Royal Oak Selfwinding 34 mm, or rose 18 carats (77450OR)"
+    },
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/77450OR.OO.1361OR.01.html",
+    "note": {
+     "tr": "Fiyat talep üzerine (AP butikleri)",
+     "en": "Price on request (AP boutiques)",
+     "fr": "Prix sur demande (boutiques AP)"
+    }
+   }
+  ]
+ }
+]
