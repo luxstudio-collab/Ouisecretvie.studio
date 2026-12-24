@@ -5383,5 +5383,180 @@
     "note": "Fiyat talep üzerine (AP butikleri)"
    }
   ]
+ },
+ {
+  "slug": "hande-ercel-bordo-ceket-pera-noel",
+  "date": "2026-12-24",
+  "title": "Pera Palas'ta Noel Arifesi: Bordo Fermuarlı Ceket, Siyah İspanyol Paça ve Ami Stiletto",
+  "subtitle": "Hande Erçel",
+  "gender": "kadin",
+  "formula": "Gümüş fermuar detaylı bordo terzi ceketi tek düğmeden kapat, siyah ispanyol paça pantolonla boyu uzat, 9 cm siyah Amina Muaddi Ami'ye bas, siyah The Row Banana'yı koluna al; çelik AP ile Hande Erçel'in bordo-siyah Noel arifesi formülünü kur. Pera Palas'ın tarihi salonunda bir Noel arifesi akşamı.",
+  "image": "/looks/hande-ercel-bordo-ceket-pera-noel.jpg",
+  "tags": [
+   "designer-picks"
+  ],
+  "place": {
+   "label": "Pera Palas · İstanbul",
+   "url": "https://www.google.com/maps/search/?api=1&query=Pera%20Palace%20Hotel%20Istanbul",
+   "credit": "SALTOnline, Wikimedia Commons, public domain",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3APera_Palas_Hotel%2C_%C4%B0stanbul_%2813080114043%29.jpg"
+  },
+  "items": [
+   {
+    "category": "Terzi ceket (kahraman)",
+    "brand": "Ceren Ocak",
+    "name": "Bordo gümüş fermuar detaylı Precision ceket",
+    "price": 45000,
+    "image": "https://cdn.shopify.com/s/files/1/0734/5537/0469/files/bordoceket_look17.png?v=1790082477",
+    "url": "https://cerenocak.com/products/precision-jacket"
+   },
+   {
+    "category": "İspanyol paça pantolon",
+    "brand": "Ceren Ocak",
+    "name": "Siyah yün ispanyol paça pantolon",
+    "price": 27000,
+    "image": "https://cdn.shopify.com/s/files/1/0734/5537/0469/files/ysl_siyah_pant_look2.jpg?v=1787943832",
+    "url": "https://cerenocak.com/products/tailored-flare-pants"
+   },
+   {
+    "category": "Stiletto",
+    "brand": "Amina Muaddi (SSENSE)",
+    "name": "Black Ami Pump 95 Heels, 9 cm topuk",
+    "price": 714,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/262415F122005_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/amina-muaddi/black-ami-pump-95-heels/19773491",
+    "currency": "USD"
+   },
+   {
+    "category": "Omuz çantası (ikon)",
+    "brand": "The Row (SSENSE)",
+    "name": "Black Small Banana Bag",
+    "price": 2060,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/241359F048011_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/the-row/black-small-banana-bag/14324381",
+    "currency": "USD"
+   },
+   {
+    "category": "Saat",
+    "brand": "Audemars Piguet",
+    "name": "Royal Oak Selfwinding 34 mm, paslanmaz çelik, beyaz kadran (77450ST)",
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/77450ST.OO.1361ST.02.html",
+    "note": "Fiyat talep üzerine (AP butikleri)"
+   }
+  ]
+ },
+ {
+  "slug": "sporty-kirmizi-mont-stmoritz-noel",
+  "date": "2026-12-24",
+  "title": "St. Moritz'te Noel Arifesi: Kırmızı Dolgulu Mont, Lacivert Jean ve Gümüş 530",
+  "subtitle": "Sporty şık",
+  "gender": "kadin",
+  "formula": "Gömlek yakalı kırmızı dolgulu montu koyu lacivert mom jeanle giy, gümüş New Balance 530'a bas; çelik AP ile Noel kırmızısını lacivert ve gümüşle sporty şık tut. St. Moritz'te karlı bir Noel arifesi sabahı.",
+  "image": "/looks/sporty-kirmizi-mont-stmoritz-noel.jpg",
+  "tags": [
+   "affordable-finds"
+  ],
+  "place": {
+   "label": "St. Moritz · İsviçre",
+   "url": "https://www.google.com/maps/search/?api=1&query=St.%20Moritz",
+   "credit": "Alps, Wikimedia Commons, Public domain",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3AStMoritz.jpg"
+  },
+  "items": [
+   {
+    "category": "Dolgulu mont (kahraman)",
+    "brand": "Ipekyol",
+    "name": "Kırmızı dolgulu gömlek yaka mont",
+    "price": 6399.2,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260012381034_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/kirmizi-dolgulu-gomlek-yaka-mont"
+   },
+   {
+    "category": "Mom jean",
+    "brand": "Ipekyol",
+    "name": "Lacivert mom fit jean",
+    "price": 2599,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260018009015_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/lacivert-mom-fit-jean-pantolon-25947"
+   },
+   {
+    "category": "Sneaker",
+    "brand": "New Balance (SSENSE)",
+    "name": "Silver 530 Sneakers",
+    "price": 85,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/251402F128038_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/new-balance/silver-530-sneakers/16016941",
+    "currency": "USD"
+   },
+   {
+    "category": "Saat",
+    "brand": "Audemars Piguet",
+    "name": "Royal Oak Selfwinding 34 mm, paslanmaz çelik, beyaz kadran (77450ST)",
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/77450ST.OO.1361ST.02.html",
+    "note": "Fiyat talep üzerine (AP butikleri)"
+   }
+  ]
+ },
+ {
+  "slug": "erkek-kahve-deri-yesil-triko-burlington",
+  "date": "2026-12-24",
+  "title": "Erkek: Londra'da Noel Arifesi, Kahve Kruvaze Deri Ceket, Yosun Yeşili Triko ve Süet Chelsea",
+  "subtitle": "Noel arifesi",
+  "gender": "erkek",
+  "formula": "Kruvaze yakalı kahve deri ceketi yosun yeşili yarım fermuarlı trikonun üstüne aç, koyu kahve pantolonla ton sür ton giy, kahve süet Chelsea botla bitir; pembe altın AP Royal Oak ile kahve-yeşil Noel formülünü kur. Londra'da Burlington Arcade'in Noel süsleri altında bir arife akşamı.",
+  "image": "/looks/erkek-kahve-deri-yesil-triko-burlington.jpg",
+  "tags": [
+   "everyday-luxury"
+  ],
+  "place": {
+   "label": "Burlington Arcade · Londra",
+   "url": "https://www.google.com/maps/search/?api=1&query=Burlington%20Arcade%20London",
+   "credit": "Gryffindor, Wikimedia Commons, CC BY-SA 3.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3ABurlington_Arcade_2444.JPG"
+  },
+  "items": [
+   {
+    "category": "Deri ceket (kahraman)",
+    "brand": "Derimod",
+    "name": "Carter kahverengi kruvaze yaka deri ceket",
+    "price": 19999,
+    "image": "https://cdn.shopify.com/s/files/1/0742/8105/8617/files/9c6703dc8c09c0bc5b64672332fa39ac.jpg?v=1791188414",
+    "url": "https://www.derimod.com.tr/products/carter-erkek-kahverengi-kruvaze-yaka-deri-ceket-26wgd6490bt-5637145360"
+   },
+   {
+    "category": "Fermuarlı triko",
+    "brand": "Bluemint",
+    "name": "Lord yosun yeşili triko",
+    "price": 6900,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/BM62020349MW-797-1_bc553ec7-3e19-4df0-b809-8110859e354c.jpg?v=1794838516",
+    "url": "https://www.bluemint.com/products/lord-moss-green-triko"
+   },
+   {
+    "category": "Pantolon",
+    "brand": "Bluemint",
+    "name": "Slade kahve pantolon",
+    "price": 7200,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/BM620091023MW-221-1.jpg?v=1794838489",
+    "url": "https://www.bluemint.com/products/slade-brown-pantolon"
+   },
+   {
+    "category": "Süet Chelsea",
+    "brand": "Derimod",
+    "name": "Kahverengi süet deri Chelsea bot",
+    "price": 6499,
+    "image": "https://cdn.shopify.com/s/files/1/0742/8105/8617/files/aed3301de784e4fc715bf89620db4352.jpg?v=1794382648",
+    "url": "https://www.derimod.com.tr/products/erkek-kahverengi-suet-deri-chelsea-bot-wm610003ds-5637145360"
+   },
+   {
+    "category": "Saat",
+    "brand": "Audemars Piguet",
+    "name": "Royal Oak Selfwinding 34 mm, 18 ayar pembe altın (77450OR)",
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/77450OR.OO.1361OR.01.html",
+    "note": "Fiyat talep üzerine (AP butikleri)"
+   }
+  ]
  }
 ]
