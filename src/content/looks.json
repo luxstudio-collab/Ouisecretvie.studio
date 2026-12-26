@@ -5741,5 +5741,180 @@
     "note": "Fiyat talep üzerine (AP butikleri)"
    }
   ]
+ },
+ {
+  "slug": "fahriye-evcen-beyaz-deri-elbise-dolmabahce",
+  "date": "2026-12-26",
+  "title": "Dolmabahçe'de Kış Daveti: Kış Beyazı Deri Halter Elbise, Siyah Kontur Blazer ve Süet Stiletto",
+  "subtitle": "Fahriye Evcen",
+  "gender": "kadin",
+  "formula": "Kış beyazı deri halter elbiseyi bel oyuntulu siyah blazerla omuzdan al, 10 cm siyah süet Gianvito Rossi stilettoya bas, siyah kroko Toteme clutch'ı eline al; sarı altın mini AP ile Fahriye Evcen'in tek renkli güçlü parça formülünü kur. Dolmabahçe Sarayı'nda bir kış daveti.",
+  "image": "/looks/fahriye-evcen-beyaz-deri-elbise-dolmabahce.jpg",
+  "tags": [
+   "designer-picks"
+  ],
+  "place": {
+   "label": "Dolmabahçe Sarayı · İstanbul",
+   "url": "https://www.google.com/maps/search/?api=1&query=Dolmabah%C3%A7e%20Palace%20Istanbul",
+   "credit": "DavidConFran, Wikimedia Commons, CC BY-SA 3.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3ADolmabah%C3%A7e_Palace.JPG"
+  },
+  "items": [
+   {
+    "category": "Kontur blazer",
+    "brand": "Ceren Ocak",
+    "name": "Siyah bel oyuntulu kontur blazer",
+    "price": 35000,
+    "image": "https://cdn.shopify.com/s/files/1/0734/5537/0469/files/siyah_ceket_look10.jpg?v=1787943832",
+    "url": "https://cerenocak.com/products/contour-blazer"
+   },
+   {
+    "category": "Deri halter elbise (kahraman)",
+    "brand": "Ceren Ocak",
+    "name": "Kış beyazı deri halter elbise",
+    "price": 50000,
+    "image": "https://cdn.shopify.com/s/files/1/0734/5537/0469/files/look26.png?v=1792660546",
+    "url": "https://cerenocak.com/products/leather-halter-dress"
+   },
+   {
+    "category": "Stiletto",
+    "brand": "Gianvito Rossi (SSENSE)",
+    "name": "Black Gianvito 105 Heels, 10 cm süet",
+    "price": 850,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/262090F122001_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/gianvito-rossi/black-gianvito-105-heels/19367721",
+    "currency": "USD"
+   },
+   {
+    "category": "Clutch",
+    "brand": "Toteme (SSENSE)",
+    "name": "Black Soft Croco-Embossed T Clutch",
+    "price": 865,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/271771F044001_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/totme/black-soft-croco-embossed-t-clutch/460580729",
+    "currency": "USD"
+   },
+   {
+    "category": "Saat",
+    "brand": "Audemars Piguet",
+    "name": "Royal Oak Mini Frosted Gold 23 mm, sarı altın (67630BA)",
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/67630BA.OO.1312BA.03-B.html",
+    "note": "Fiyat talep üzerine (AP butikleri)"
+   }
+  ]
+ },
+ {
+  "slug": "sporty-lacivert-kapitone-courchevel",
+  "date": "2026-12-26",
+  "title": "Courchevel'de Kayak Sonrası: Kürk Yakalı Lacivert Kapitone Mont, Ekru Kadife Pantolon ve Spezial",
+  "subtitle": "Sporty şık",
+  "gender": "kadin",
+  "formula": "Çıkarılabilir kürk yakalı lacivert kapitone montu ekru kemerli kadife pantolonla aç, kahve süet adidas Handball Spezial'e bas; çelik AP ile lacivert-ekru-kahve üçlüsünü sporty şık tut. Courchevel'de kayak sonrası bir cumartesi öğleden sonrası.",
+  "image": "/looks/sporty-lacivert-kapitone-courchevel.jpg",
+  "tags": [
+   "affordable-finds"
+  ],
+  "place": {
+   "label": "Courchevel 1850 · Fransa",
+   "url": "https://www.google.com/maps/search/?api=1&query=Courchevel%201850",
+   "credit": "Nikgrech, Wikimedia Commons, CC BY-SA 3.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3ACourchevel_1850.JPG"
+  },
+  "items": [
+   {
+    "category": "Kapitone mont (kahraman)",
+    "brand": "Ipekyol",
+    "name": "Lacivert çıkarılabilir yakalı kapitone mont",
+    "price": 11199.3,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260012398015_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/lacivert-cikarilabilir-yakali-kapitone-mont"
+   },
+   {
+    "category": "Kadife pantolon",
+    "brand": "Ipekyol",
+    "name": "Ekru kemerli kadife pantolon",
+    "price": 2999.5,
+    "image": "https://ipekyol.sm.mncdn.com/mnresize/1500/-/ipekyol/products/FW2627/Koleksiyon/IW6260003222018_10.jpg",
+    "url": "https://www.ipekyol.com.tr/urun/ekru-kemerli-kadife-pantolon"
+   },
+   {
+    "category": "Sneaker",
+    "brand": "adidas Originals (SSENSE)",
+    "name": "Brown Handball Spezial Sneakers",
+    "price": 110,
+    "image": "https://img.ssensemedia.com/images/b_white,c_lpad,g_south,h_1800,w_1200/f_auto,dpr_1.0/271751F128077_1/x.jpg",
+    "url": "https://www.ssense.com/en-us/women/product/adidas-originals/brown-handball-spezial-sneakers/935672210",
+    "currency": "USD"
+   },
+   {
+    "category": "Saat",
+    "brand": "Audemars Piguet",
+    "name": "Royal Oak Selfwinding 34 mm, paslanmaz çelik, beyaz kadran (77450ST)",
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/77450ST.OO.1361ST.02.html",
+    "note": "Fiyat talep üzerine (AP butikleri)"
+   }
+  ]
+ },
+ {
+  "slug": "erkek-gri-deri-ceket-lacivert-triko-prag",
+  "date": "2026-12-26",
+  "title": "Erkek: Prag'da Cumartesi, Gri Hakim Yaka Deri Ceket, Lacivert Fermuarlı Triko ve Siyah Chelsea",
+  "subtitle": "Hafta sonu",
+  "gender": "erkek",
+  "formula": "Vintage efektli gri hakim yaka deri ceketi lacivert yarım fermuarlı trikonun üstüne giy, siyah chino ile keskinleştir, siyah deri Chelsea botla bitir; çelik AP Royal Oak ile gri-lacivert-siyah şehir formülünü kur. Prag'da Eski Şehir Meydanı'nda Noel pazarının son günlerinde bir cumartesi.",
+  "image": "/looks/erkek-gri-deri-ceket-lacivert-triko-prag.jpg",
+  "tags": [
+   "everyday-luxury"
+  ],
+  "place": {
+   "label": "Eski Şehir Meydanı · Prag",
+   "url": "https://www.google.com/maps/search/?api=1&query=Old%20Town%20Square%20Prague",
+   "credit": "Hynek Moravec, Wikimedia Commons, CC BY-SA 3.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File%3APrague_christmas_market_9949a.jpg"
+  },
+  "items": [
+   {
+    "category": "Deri ceket (kahraman)",
+    "brand": "Derimod",
+    "name": "Dexter gri hakim yaka deri ceket",
+    "price": 19999,
+    "image": "https://cdn.shopify.com/s/files/1/0742/8105/8617/files/2fcb7dfc453a142c51a44de19eb32e71.jpg?v=1791821283",
+    "url": "https://www.derimod.com.tr/products/dexter-erkek-gri-hakim-yaka-deri-ceket-26wge66412n-5637197827"
+   },
+   {
+    "category": "Fermuarlı triko",
+    "brand": "Bluemint",
+    "name": "Nathan lacivert triko",
+    "price": 4400,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/BM25020184MW-155-1.jpg?v=1794838580",
+    "url": "https://www.bluemint.com/products/nathan-dark-navy-triko"
+   },
+   {
+    "category": "Chino",
+    "brand": "Bluemint",
+    "name": "Travel Chino siyah pantolon",
+    "price": 7800,
+    "image": "https://cdn.shopify.com/s/files/1/0717/0192/1849/files/BM24009351MW-111-1.jpg?v=1794838523",
+    "url": "https://www.bluemint.com/products/travel-chino-black-pantolon"
+   },
+   {
+    "category": "Chelsea bot",
+    "brand": "Derimod",
+    "name": "Siyah deri casual Chelsea bot",
+    "price": 6999,
+    "image": "https://cdn.shopify.com/s/files/1/0742/8105/8617/files/1c2b8f47b7b1813d1766902a89f86cfa.jpg?v=1795176567",
+    "url": "https://www.derimod.com.tr/products/erkek-siyah-deri-casual-chelsea-bot-wm650009dv-5637145339"
+   },
+   {
+    "category": "Saat",
+    "brand": "Audemars Piguet",
+    "name": "Royal Oak Selfwinding 41 mm, paslanmaz çelik, gri kadran (15510ST)",
+    "price": 0,
+    "url": "https://www.audemarspiguet.com/com/en/watch-collection/royal-oak/15510ST.OO.1320ST.10.html",
+    "note": "Fiyat talep üzerine (AP butikleri)"
+   }
+  ]
  }
 ]
